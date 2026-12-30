@@ -1,0 +1,212 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\captionsetup{font=small}
+
+% Section style: bold heading like "Part 1: ..."
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+% Subsection style: bullet + bold
+\titleformat{\subsection}{\normalsize\bfseries}{\textbullet\ \thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+
+% Figures: placed right here; each one is resized to use the space left on the page.
+% Pass 1 writes figfill.tex with the gap left before a figure that had to go to the next page;
+% pass 2 makes the figure before that gap bigger so the gap is filled.
+\newlength\remain \newlength\natH \newlength\capH \newlength\extra
+\newsavebox\figbox \newsavebox\tabbox \newlength\figmaxh \setlength\figmaxh{0.5\textheight}
+\newcounter{figk}\setlength\intextsep{8pt plus 2pt minus 2pt}\newlength\minH
+\def\figmin{0.5}\def\figfloor{0.25}
+\newif\iffillpass
+\IfFileExists{figfill.tex}{\input{figfill.tex}\fillpasstrue}{\fillpassfalse
+  \newwrite\fillout\immediate\openout\fillout=figfill.tex}
+\makeatletter
+\newcommand{\fig}[3][\linewidth]{%
+  \par\penalty-100
+  \stepcounter{figk}%
+  \sbox\figbox{\includegraphics[width=#1,height=\figmaxh,keepaspectratio]{#2}}%
+  \@ifundefined{figextra\thefigk}{}{%
+    \setlength\extra{\@nameuse{figextra\thefigk}}\addtolength\extra{\ht\figbox}%
+    \sbox\figbox{\includegraphics[width=\linewidth,height=\extra,keepaspectratio]{#2}}}%
+  \setlength\natH{\ht\figbox}%
+  \setlength\capH{3.6\baselineskip}\addtolength\capH{2\intextsep}%
+  \setlength\remain{\pagegoal}\addtolength\remain{-\pagetotal}\addtolength\remain{-\capH}%
+  \ifdim\pagegoal=\maxdimen \setlength\remain{\textheight}\addtolength\remain{-\capH}\fi
+  \ifdim\natH>\remain
+    \setlength\minH{\figmin\natH}\ifdim\minH<\figfloor\textheight\setlength\minH{\figfloor\textheight}\fi
+    \ifdim\remain>\minH
+      \sbox\figbox{\includegraphics[width=#1,height=\remain,keepaspectratio]{#2}}%
+    \else
+      \iffillpass\else\ifdim\remain>20pt
+        \immediate\write\fillout{\string\@namedef{figextra\the\numexpr\value{figk}-1\relax}{\the\dimexpr\remain+\capH-14pt\relax}}%
+      \fi\fi
+      \newpage
+    \fi
+  \fi
+  \begin{figure}[H]\centering
+  \usebox\figbox
+  \caption{#3}
+  \end{figure}}
+\newcommand{\fittable}[1]{%
+  \par\penalty-100
+  \sbox\tabbox{\begin{minipage}{\linewidth}#1\end{minipage}}%
+  \setlength\remain{\pagegoal}\addtolength\remain{-\pagetotal}%
+  \setlength\natH{\ht\tabbox}\addtolength\natH{\dp\tabbox}\addtolength\natH{40pt}%
+  \ifdim\natH>\remain
+    \iffillpass\else\ifdim\remain>20pt
+      \immediate\write\fillout{\string\@namedef{figextra\thefigk}{\the\dimexpr\remain-14pt\relax}}%
+    \fi\fi
+    \newpage
+  \fi
+  \begin{table}[H]\usebox\tabbox\end{table}}
+\makeatother
+
+% Note: figfill.tex holds the extra figure heights for this layout.
+% If you change the text, delete figfill.tex and compile twice.
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries ECE 09430: Project Report}\\[4pt]
+{\large 1U CubeSat Communications Subsystem, 437.5\,MHz Communications Board Design}
+\end{center}
+\vspace{-4pt}
+\hrule
+\vspace{6pt}
+
+\section{Introduction}
+In this project we design the communications board for a 1U CubeSat working at 437.5\,MHz in the 70\,cm band. The board gets data from the satellite computer over UART and sends it down to the ground station using the ADF7021-N transceiver, a driver stage and our Lab~4 power amplifier. On the receive side the antenna goes through a T/R switch to our Lab~2 LNA and then into the ADF7021-N.
+
+The board is 90\,mm $\times$ 96\,mm, 2 layers on 1.6\,mm FR4. We do the schematic and the layout in Altium Designer and we simulate all the matching networks in ADS to show $S_{11}$ is below $-15$\,dB at 437.5\,MHz. We find the line widths with ADS LineCalc.
+
+\section{Concept of Operations}
+For most of the 90 minute orbit the satellite is out of view of the ground station, so the board stays in Idle/Listen. In this mode the ADF7021-N is in RX, the T/R switch is on the receive path with the LNA on, and the PA, driver and 7.5\,V boost are off. While it is listening the MCU keeps buffering the telemetry coming from the satellite computer over UART into the SPI flash.
+
+When the satellite passes over Rowan the ground station sends an uplink command. The MCU checks the packet and if it is valid it goes to TX setup: the LNA is turned off, the boost converter is turned on, the switch is moved to the transmit path and the PA is biased. Then the ADF7021-N goes to TX and the board sends the buffered data at +30\,dBm for the 8 to 10 minute pass. After the pass or when the timer runs out it ramps down, turns the PA and boost off, puts the switch back to RX and goes back to listening. If there is an over-temperature, PLL unlock or brown-out the board goes to a safe mode where it only receives until it is reset.
+
+\fig{conops.png}{CONOPS state machine for one orbit}
+
+\section{Block Diagram and Schematic}
+\subsection{Block Diagram}
+Figure~\ref{fig:block} shows the full system. The MSP430FR5994 talks to the satellite computer through the UART header J202 and controls the ADF7021-N over SPI. The GPIO lines from the MCU control the T/R switch (TR\_CTRL), the PA, the driver, the LNA supply and the boost converter. On the RF side the TX path goes RFOUT, N1, driver, PA, low pass filter and into RF1 of the PE4259 switch, and the RX path comes out of RF2, through the LNA and N5 into RFIN. The common pin of the switch goes to the SMA connector J601.
+
+\fig{block_diagram.png}{Functional block diagram of the communications board\label{fig:block}}
+
+\subsection{Schematic}
+We split the schematic into six sheets, one for each block. Nets that go between sheets use global labels with the same name.
+
+The power sheet takes 5\,V and 3.3\,V from the power bus header J101. The 3.3\,V from the bus goes to the MCU and the AP2112K LDO makes a separate 3.3\,V for the radio. The LNA and the driver each have a load switch so we can turn them off, and the MT3608 boost makes the 7.5\,V for the PA drain.
+
+\fig{02_Altium_Schematic_Power.png}{Power sheet}
+
+The MCU sheet has the MSP430FR5994 with its decoupling caps, the 32.768\,kHz crystal, the SPI flash, the debug header and the UART header J202.
+
+\fig[0.8\linewidth]{03_Altium_Schematic_MCU.png}{MCU sheet}
+
+The radio sheet has the ADF7021-N with the 19.2\,MHz TCXO, the regulator caps and the loop filter. The TX match N1 and the RX match N5 are also on this sheet.
+
+\fig[0.8\linewidth]{04_Altium_Schematic_Radio_ADF7021.png}{Radio sheet with the ADF7021-N}
+\fig[0.85\linewidth]{05_Altium_Schematic_Radio_detail_N1_N5.png}{Zoom on the radio sheet, N1 is L301, C319, L302 and N5 is C321, L303}
+
+The TX sheet has the driver, the 3\,dB pad, the PA with the input match N2 (7.5\,nH, 22\,pF) and output match N3 (8.2\,nH, 16\,pF) from Lab~4, and the 5th order low pass filter N6. We draw the RF sheets like an ADS schematic, the signal goes in a straight line from left to right, the shunt parts go down to ground and the bias feeds go up to the supply.
+
+\fig{06_Altium_Schematic_TX_chain.png}{TX sheet}
+\fig{07_Altium_Schematic_TX_detail_PA_LPF.png}{Zoom on the PA and the low pass filter}
+
+The RX sheet is the Lab~2 LNA with the NE85634, its bias resistors and the input match N4.
+
+\fig[0.85\linewidth]{09_Altium_Schematic_RX_LNA_detail.png}{RX sheet with the LNA}
+
+The front end sheet has the PE4259 switch. RF1 is connected to the TX path, RF2 to the LNA and the common pin goes to the SMA connector.
+
+\fig{10_Altium_Schematic_Frontend_TR_switch.png}{Front end sheet with the T/R switch and the SMA connector}
+
+\section{ADS Matching Networks and LineCalc}
+We simulate every matching network in ADS using an S-parameter simulation. Port~1 is the 50\,$\Omega$ side and we terminate the other port with the impedance the network has to match. Table~\ref{tab:match} has the results at 437.5\,MHz.
+
+\fittable{\centering\small
+\captionof{table}{Matching network results at 437.5\,MHz}\label{tab:match}
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+Network & Where & Values & Result\\
+\midrule
+N1 & ADF7021-N RFOUT to 50\,$\Omega$ & 24\,nH series, 3.3\,pF and 82\,nH shunt & $S_{11}=-29.7$\,dB\\
+N2 & Driver to PA input & 7.5\,nH, 22\,pF (Lab~4) & $S_{11}=-17.3$\,dB\\
+N3 & PA drain to switch & 8.2\,nH, 16\,pF (Lab~4) & Power match from Lab~4\\
+N4 & Switch to LNA input & Lab~2 input match & $S_{11}=-20.4$\,dB\\
+N5 & LNA to ADF7021-N RFIN & 3.0\,pF series, 27\,nH shunt & $S_{11}=-26.8$\,dB\\
+N6 & Low pass filter & 9.1\,pF, 18\,nH, 18\,pF, 18\,nH, 9.1\,pF & $S_{11}=-46.5$\,dB, $S_{21}$ at 875\,MHz $=-31.2$\,dB\\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{N1 and N5}
+N1 has to show the ADF7021-N output its optimum load $Z_{opt} = 99.6 + j65.1\,\Omega$, so in ADS we put the conjugate of $Z_{opt}$ on the far port and look at $S_{11}$ from the 50\,$\Omega$ side. N5 matches the RFIN impedance of $63.8 - j130.7\,\Omega$ to 50\,$\Omega$ with a series cap and a shunt inductor. We put both networks in the same schematic with different ports.
+
+\fig[0.75\linewidth]{ADS_01_N1_N5_ADF_Match_Schematic.png}{N1 and N5 schematic in ADS}
+
+At 437.5\,MHz we get $S_{11}=-29.7$\,dB for N1 and $-26.8$\,dB for N5, and both are under $-15$\,dB from 430\,MHz to 445\,MHz.
+
+\fig[0.65\linewidth]{ADS_02_N1_N5_S11_Result.png}{$S_{11}$ of N1 (m1) and N5 (m2)}
+
+\subsection{N2 and N3}
+The PA networks come from Lab~4. The input match N2 gives $S_{11}=-17.3$\,dB at 437.5\,MHz with 13.5\,dB of gain and the PA is stable ($K = 1.91$). N3 on the output is designed for output power and not as a conjugate match so $S_{22}$ is only $-2.1$\,dB, which is expected. We check its performance with the Lab~4 harmonic balance simulation where we get 14.7\,dB of gain at 15\,dBm input.
+
+\fig{ADS_03_N2_N3_PA_Lab4_Sparam.png}{Lab~4 PA S-parameters}
+
+\subsection{N4}
+The LNA input match comes from Lab~2. At 437.5\,MHz $S_{11}$ is $-20.4$\,dB and $S_{22}$ is $-15.0$\,dB and the stability factor stays above 1 for the whole sweep.
+
+\fig[0.85\linewidth]{ADS_04_N4_LNA_Lab2_Sparam.png}{Lab~2 LNA S-parameters}
+
+\subsection{N6 Low Pass Filter}
+The low pass filter after the PA has to pass 437.5\,MHz and cut the second harmonic at 875\,MHz by at least 25\,dB. With the first values (7.5\,pF, 22\,nH, 12\,pF, 22\,nH, 7.5\,pF) $S_{11}$ is only $-13.9$\,dB so it does not meet the $-15$\,dB requirement. We change the values to 9.1\,pF, 18\,nH, 18\,pF, 18\,nH and 9.1\,pF, which are all standard values.
+
+\fig[0.85\linewidth]{ADS_05_N6_LPF_Schematic.png}{Low pass filter N6 in ADS}
+
+With the new values $S_{11}$ is $-46.5$\,dB at 438\,MHz and $S_{21}$ at 875\,MHz is $-31.2$\,dB so the filter passes both requirements.
+
+\fig[0.65\linewidth]{ADS_06_N6_LPF_S11_S21_Result.png}{$S_{11}$ and $S_{21}$ of the low pass filter}
+
+\subsection{LineCalc}
+For the 50\,$\Omega$ lines we use LineCalc with 1.6\,mm FR4, $\varepsilon_r = 4.4$ and 35\,$\mu$m copper at 437.5\,MHz. The width comes out to 2.99\,mm. We use this width for the longer RF lines on the board. For the short pieces between the 0402 and 0603 parts the lines are narrower since they are very short compared to the wavelength.
+
+\fig[0.9\linewidth]{ADS_07_LineCalc_50ohm_Microstrip.png}{LineCalc result for the 50\,$\Omega$ line}
+
+\section{PCB Layout}
+The board is 2 layers, a 1.51\,mm FR4 core with 1\,oz copper on both sides which gives 1.6\,mm total. The top layer has all the parts and most of the routing and the bottom layer is ground.
+
+\fig[0.9\linewidth]{11_Altium_Layer_Stack_2L_FR4_1p6mm.png}{Layer stack in Altium}
+
+Step 1 is the placement. We place the parts by block so the RF goes in one direction. The ADF7021-N and the MCU go on the left, the TX chain goes across the middle, the LNA goes at the top and the switch and SMA connector go on the right edge. The power supply goes in the bottom right away from the receive side.
+
+\fig{18_Altium_PCB_Step1_Placement.png}{Step 1, placement of the parts}
+
+Step 2 is the routing. We route the RF lines first to keep them short and straight and then we route the SPI, control and power lines around them. Here the ground pours are hidden so we can see the tracks.
+
+\fig{19_Altium_PCB_Step2_Tracks_Without_Pours.png}{Step 2, tracks with the ground pours hidden}
+
+Step 3 is the RF part of the board. We use the 2.99\,mm width from LineCalc for the 50\,$\Omega$ lines and we place the matching parts right on the line.
+
+\fig{15_Altium_PCB_RF_Chain_Zoom.png}{Step 3, zoom on the RF section}
+
+Step 4 is the ground. We add ground pours on both layers and connect them with stitching vias all over the board.
+
+\fig{12_Altium_PCB_Full_Board.png}{Step 4, finished board with the ground pours}
+\fig{13_Altium_PCB_Top_Layer.png}{Top layer}
+\setlength\figmaxh{0.8\textheight}\fig{14_Altium_PCB_Bottom_Layer_GND.png}{Bottom layer (ground)}
+
+\end{document}

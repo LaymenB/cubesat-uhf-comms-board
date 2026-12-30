@@ -1,0 +1,22 @@
+# Altium
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.PrjPcbStructure
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+# Office and OS
+~$*
+.~lock.*
+Thumbs.db
+.DS_Store
+# Vendor data, not redistributable
+AFT05MS004N_SP.s2p

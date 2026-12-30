@@ -1,0 +1,16 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+INCLUDE $HPEESOF_DIR/examples/DesignKit/DemoKit_Non_Linear/DemoKit_Non_Linear_v2.0/lib.defs
+INCLUDE $HPEESOF_DIR/examples/DesignKit/DemoKit_mmWave/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/Analog_Parts_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/HFDiode_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/Meas_SMT_Passive_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/Microwave_Transistors_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/RF_Passive_SMT_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/RF_Transistors_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/S_Parameter_vendor_kit/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/System_Lib_vendor_kit/lib.defs
+DEFINE labs#2drf_lib labs-rf_lib
+ASSIGN labs#2drf_lib libMode shared
+INCLUDE $HOME/Desktop/GettingStartedKeysight/AFT05MS004N_Level1_Rev0_DK/lib.defs
+INCLUDE $HOME/Desktop/GettingStartedKeysight/RF_Power_ADS_DesignKit_ADS2022_2p3/lib.defs

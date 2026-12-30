@@ -1,0 +1,7 @@
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.SCHDOT binary
+*.oa binary
+*.ds binary
+*.db binary

@@ -1,0 +1,307 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.2,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "other_line_width": 0.15,
+        "silk_line_width": 0.15,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.15
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.13,
+        "min_via_diameter": 0.5,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.08,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "rule_severities": {
+        "silk_overlap": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_edge_clearance": "ignore",
+        "text_height": "ignore",
+        "lib_footprint_issues": "ignore",
+        "lib_footprint_mismatch": "ignore",
+        "footprint_type_mismatch": "ignore"
+      },
+      "track_widths": [
+        0.0,
+        0.25,
+        0.4,
+        0.6,
+        1.0,
+        2.99
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ]
+    },
+    "layer_presets": []
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "CubeSat_COMMS.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RF50",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.99,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+7V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V_DRV"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "BST_SW"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "DRV_IN"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "DRV_OUT"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PAD_IN"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PA_IN"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PAM_1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PAM_2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PA_GATE"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PA_DRAIN"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "PAO_1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LPF_IN"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LPF_2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "TX_RF"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "SW_RF1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "SW_RF2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "SW_RFC"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ANT_1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ANT_2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ANT_3"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "RX_RF"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LNA_1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LNA_2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LNA_B"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LNA_C"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "LNA_O1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ADF_RX_50"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ADF_RFOUT"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ADF_RFIN"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "ADF_RFINB"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "TXM_1"
+      }
+    ]
+  },
+  "pcbnew": {
+    "last_paths": {},
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "drawing": {
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "0085f5fe-16b7-52b3-84c7-dbe2f8ce7662",
+      "Root"
+    ],
+    [
+      "6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3",
+      "Power"
+    ],
+    [
+      "c1fc0a2e-ef9d-5017-bc28-f368fa19850b",
+      "MCU"
+    ],
+    [
+      "8ba2f4a3-c111-5036-9f70-ed0fc0538836",
+      "Radio"
+    ],
+    [
+      "43064c80-2379-5211-a1c3-e98ed408a6fa",
+      "TX"
+    ],
+    [
+      "1b68727e-cc17-51a3-8c96-2f1d5f4563f7",
+      "RX"
+    ],
+    [
+      "f6175560-da66-5019-89e7-c85af58b16c8",
+      "FrontEnd"
+    ]
+  ],
+  "text_variables": {}
+}

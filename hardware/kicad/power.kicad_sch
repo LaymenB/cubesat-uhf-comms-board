@@ -1,0 +1,5469 @@
+(kicad_sch
+  (version 20211123)
+  (generator eeschema)
+  (uuid c35d8742-1e01-5c11-9791-8d22020336fa)
+  (paper "A3")
+  (title_block
+    (title "CubeSat_COMMS - Power")
+    (date "2026-12-18")
+    (rev "A")
+    (comment 1 "1U CubeSat COMMS subsystem, 437.5 MHz, ADF7021-N + AFT05MS004N PA + NE85634 LNA")
+    (comment 2 "Power: 5V input, RF LDO, 7.5V boost, load switches"))
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x04"
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (id 0)
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x04"
+        (id 1)
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "connector"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (id 6)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Conn_01x04_1_1"
+        (rectangle
+          (start -1.27 -4.953)
+          (end 0 -5.207)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -5.08 0)
+          (length 3.81)
+          (name "Pin_4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (id 0)
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (id 1)
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (id 2)
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (id 6)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS:AP2112K-3.3"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (id 0)
+        (at -5.08 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "AP2112K-3.3"
+        (id 1)
+        (at -5.08 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Description" "600 mA LDO, 3.3 V, SOT-23-5"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "AP2112K-3.3_0_1"
+        (rectangle
+          (start -5.08 5.08)
+          (end 5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "AP2112K-3.3_1_1"
+        (pin power_in line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "VIN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name "VOUT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS:MT3608"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (id 0)
+        (at -5.08 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "MT3608"
+        (id 1)
+        (at -5.08 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Description" "1.2 MHz boost converter, SOT-23-6"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "MT3608_0_1"
+        (rectangle
+          (start -5.08 5.08)
+          (end 5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "MT3608_1_1"
+        (pin power_in line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "IN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name "SW"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "FB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 7.62 -2.54 180)
+          (length 2.54)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:L"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "L"
+        (id 0)
+        (at -1.27 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "L"
+        (id 1)
+        (at 1.905 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "inductor choke coil reactor magnetic"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Inductor"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+        (id 6)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "L_0_1"
+        (arc
+          (start 0 -2.54)
+          (mid 0.6323 -1.905)
+          (end 0 -1.27)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 -1.27)
+          (mid 0.6323 -0.635)
+          (end 0 0)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 0)
+          (mid 0.6323 0.635)
+          (end 0 1.27)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 1.27)
+          (mid 0.6323 1.905)
+          (end 0 2.54)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "L_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:D_Schottky"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (id 0)
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "D_Schottky"
+        (id 1)
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "diode Schottky"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Schottky diode"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+        (id 6)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "D_Schottky_0_1"
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.905 0.635)
+            (xy -1.905 1.27)
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27)
+            (xy -0.635 -1.27)
+            (xy -0.635 -0.635))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "D_Schottky_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (id 0)
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (id 1)
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (id 6)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:Q_PMOS_GSD"
+      (pin_names
+        (offset 0) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Q"
+        (id 0)
+        (at 5.08 1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "Q_PMOS_GSD"
+        (id 1)
+        (at 5.08 -1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (id 2)
+        (at 5.08 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "P-MOSFET transistor, gate/source/drain"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Q_PMOS_GSD_0_1"
+        (polyline
+          (pts
+            (xy 0.254 0)
+            (xy -2.54 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.254 1.905)
+            (xy 0.254 -1.905))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 -1.27)
+            (xy 0.762 -2.286))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 0.508)
+            (xy 0.762 -0.508))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 2.286)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 2.54)
+            (xy 2.54 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -2.54)
+            (xy 2.54 0)
+            (xy 0.762 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 1.778)
+            (xy 3.302 1.778)
+            (xy 3.302 -1.778)
+            (xy 0.762 -1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.286 0)
+            (xy 1.27 0.381)
+            (xy 1.27 -0.381)
+            (xy 2.286 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 2.794 -0.508)
+            (xy 2.921 -0.381)
+            (xy 3.683 -0.381)
+            (xy 3.81 -0.254))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 3.302 -0.381)
+            (xy 2.921 0.254)
+            (xy 3.683 0.254)
+            (xy 3.302 -0.381))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 1.651 0)
+          (radius 2.794)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.54 -1.778)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (circle
+          (center 2.54 1.778)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "Q_PMOS_GSD_1_1"
+        (pin input line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 -5.08 90)
+          (length 2.54)
+          (name "S"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 5.08 270)
+          (length 2.54)
+          (name "D"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:Q_NMOS_GSD"
+      (pin_names
+        (offset 0) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Q"
+        (id 0)
+        (at 5.08 1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "Q_NMOS_GSD"
+        (id 1)
+        (at 5.08 -1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (id 2)
+        (at 5.08 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "N-MOSFET transistor, gate/source/drain"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Q_NMOS_GSD_0_1"
+        (polyline
+          (pts
+            (xy 0.254 0)
+            (xy -2.54 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.254 1.905)
+            (xy 0.254 -1.905))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 -1.27)
+            (xy 0.762 -2.286))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 0.508)
+            (xy 0.762 -0.508))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 2.286)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 2.54)
+            (xy 2.54 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -2.54)
+            (xy 2.54 0)
+            (xy 0.762 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 -1.778)
+            (xy 3.302 -1.778)
+            (xy 3.302 1.778)
+            (xy 0.762 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.016 0)
+            (xy 2.032 0.381)
+            (xy 2.032 -0.381)
+            (xy 1.016 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 2.794 0.508)
+            (xy 2.921 0.381)
+            (xy 3.683 0.381)
+            (xy 3.81 0.254))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 3.302 0.381)
+            (xy 2.921 -0.254)
+            (xy 3.683 -0.254)
+            (xy 3.302 0.381))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 1.651 0)
+          (radius 2.794)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.54 -1.778)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (circle
+          (center 2.54 1.778)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "Q_NMOS_GSD_1_1"
+        (pin input line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 -5.08 90)
+          (length 2.54)
+          (name "S"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 5.08 270)
+          (length 2.54)
+          (name "D"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS_PWR:+5V"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "+5V"
+        (id 1)
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"+5V\""
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "+5V_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+5V_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0) hide
+          (name "+5V"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS_PWR:+3V3"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "+3V3"
+        (id 1)
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"+3V3\""
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "+3V3_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+3V3_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0) hide
+          (name "+3V3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (id 1)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS_PWR:+3V3_RF"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "+3V3_RF"
+        (id 1)
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"+3V3_RF\""
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "+3V3_RF_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+3V3_RF_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0) hide
+          (name "+3V3_RF"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS_PWR:+7V5"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "+7V5"
+        (id 1)
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"+7V5\""
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "+7V5_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+7V5_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0) hide
+          (name "+7V5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS_PWR:+5V_DRV"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "+5V_DRV"
+        (id 1)
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"+5V_DRV\""
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "+5V_DRV_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+5V_DRV_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0) hide
+          (name "+5V_DRV"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "CubeSat_COMMS_PWR:+3V3_LNA"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (id 0)
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "+3V3_LNA"
+        (id 1)
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"+3V3_LNA\""
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "+3V3_LNA_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+3V3_LNA_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0) hide
+          (name "+3V3_LNA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:PWR_FLAG"
+      (power)
+      (pin_numbers hide)
+      (pin_names
+        (offset 0) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#FLG"
+        (id 0)
+        (at 0 1.905 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "PWR_FLAG"
+        (id 1)
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (id 2)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (id 3)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "flag power"
+        (id 4)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Special symbol for telling ERC where power comes from"
+        (id 5)
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name "pwr"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x04")
+    (at 283.21 243.84 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid be6180a4-ed34-51e1-ba4c-6b9cd42bfb42)
+    (property "Reference" "J101"
+      (id 0)
+      (at 278.13 239.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "PWR_BUS"
+      (id 1)
+      (at 278.13 250.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+      (id 2)
+      (at 283.21 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 283.21 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Note" "EPS bus: +5V, +3V3, GND, GND"
+      (id 4)
+      (at 283.21 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 527062cd-fe53-5540-9259-357134aeb78e))
+    (pin "2"
+      (uuid c773be0c-3e0f-581d-a230-5de482247ce0))
+    (pin "3"
+      (uuid 6ce0ac41-6cc3-527f-8f6a-f5c9950d0864))
+    (pin "4"
+      (uuid 7f76e078-71e0-53cd-86a5-86c567c4a8d7)))
+  (symbol
+    (lib_id "Device:C")
+    (at 260.35 237.49 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 6886d0b4-1585-50d7-9376-911bb828cde0)
+    (property "Reference" "C101"
+      (id 0)
+      (at 262.55 236.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF"
+      (id 1)
+      (at 262.55 238.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (id 2)
+      (at 260.35 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 260.35 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 1c41a8b9-83a7-5775-a7da-ca0861d2387a))
+    (pin "2"
+      (uuid 286f546e-5511-533c-953e-ed8fd8e4cb7d)))
+  (symbol
+    (lib_id "Device:C")
+    (at 285.75 233.68 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 048be84a-08af-5e68-ad83-d762bab36b5a)
+    (property "Reference" "C102"
+      (id 0)
+      (at 287.95 232.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (id 1)
+      (at 287.95 234.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (id 2)
+      (at 285.75 233.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 285.75 233.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 02a7860e-8138-5e46-a7a8-d26c83064222))
+    (pin "2"
+      (uuid 206559c1-45da-56f3-93fa-da1ba7fcfd07)))
+  (symbol
+    (lib_id "Device:C")
+    (at 302.26 231.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 3f2fc325-de43-5644-bec7-e2d6468d8540)
+    (property "Reference" "C103"
+      (id 0)
+      (at 304.46 230.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF"
+      (id 1)
+      (at 304.46 232.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (id 2)
+      (at 302.26 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 302.26 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid fcc4764a-2c3e-58cc-903e-0ea59e1262b3))
+    (pin "2"
+      (uuid 06ab96d2-2c0c-5a7a-afe7-6f0a49bc173e)))
+  (symbol
+    (lib_id "CubeSat_COMMS:AP2112K-3.3")
+    (at 250.19 62.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 1c30dddb-62d7-5fb9-b4eb-38309ee64324)
+    (property "Reference" "U101"
+      (id 0)
+      (at 242.57 58.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "AP2112K-3.3"
+      (id 1)
+      (at 242.57 66.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+      (id 2)
+      (at 250.19 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 250.19 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "AP2112K-3.3TRG1"
+      (id 4)
+      (at 250.19 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 85b3710c-013f-56bd-b828-87c30ff36368))
+    (pin "3"
+      (uuid 47494544-f99c-52a2-bc86-f0fb41264906))
+    (pin "2"
+      (uuid 31ef3dc4-3aa2-5ca0-92e2-1d5f59fd91e5))
+    (pin "5"
+      (uuid c45e8723-f37a-5670-896e-681faedb0f8e))
+    (pin "4"
+      (uuid cbbe9167-2f67-55b7-86ec-3a7c868366c0)))
+  (no_connect
+    (at 257.81 62.23)
+    (uuid 1035b800-f41e-519c-aac2-c47a9b2d9ab6))
+  (symbol
+    (lib_id "Device:C")
+    (at 252.73 237.49 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid e850203d-376b-5272-8688-bd5047902223)
+    (property "Reference" "C104"
+      (id 0)
+      (at 254.93 236.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1uF"
+      (id 1)
+      (at 254.93 238.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (id 2)
+      (at 252.73 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 252.73 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid c4ac1334-d53f-5ad3-87d0-f6390dedb33c))
+    (pin "2"
+      (uuid 656f0bb8-5223-5269-92bb-ed21ff4e39ef)))
+  (symbol
+    (lib_id "Device:C")
+    (at 274.32 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 47621379-7bb9-5b5c-9a3f-ac18f775bc2c)
+    (property "Reference" "C105"
+      (id 0)
+      (at 276.52 54.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF"
+      (id 1)
+      (at 276.52 56.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (id 2)
+      (at 274.32 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 274.32 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid abf13e50-de80-5839-8001-51d58bc620ea))
+    (pin "2"
+      (uuid 1b2dca22-b6fe-50b6-b1d9-ae54457fc523)))
+  (symbol
+    (lib_id "Device:C")
+    (at 226.06 48.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid fbda4a9e-af6d-5157-b634-a6ade1e13a5f)
+    (property "Reference" "C106"
+      (id 0)
+      (at 228.26 47.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (id 1)
+      (at 228.26 49.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (id 2)
+      (at 226.06 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 226.06 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 58751d77-86b5-563a-8a86-5de160e33bb9))
+    (pin "2"
+      (uuid 005a0185-4a37-5afb-b342-6d697735cc05)))
+  (symbol
+    (lib_id "CubeSat_COMMS:MT3608")
+    (at 378.46 176.53 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 68c2183f-e515-5d51-8676-c213ca6c3ea1)
+    (property "Reference" "U102"
+      (id 0)
+      (at 370.84 172.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "MT3608"
+      (id 1)
+      (at 370.84 181.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+      (id 2)
+      (at 378.46 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 378.46 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "MT3608 (Aerosemi)"
+      (id 4)
+      (at 378.46 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "5"
+      (uuid 915dbcbb-e047-5697-b28c-e0082ff7ab19))
+    (pin "4"
+      (uuid 051d7820-4e90-594d-88db-d6dbaf8f6d3d))
+    (pin "2"
+      (uuid e9761e5c-23f0-5b3e-8f4b-08458918fa76))
+    (pin "1"
+      (uuid 2b21b228-7120-5177-9161-619eea618272))
+    (pin "3"
+      (uuid 3c8321d2-2ca2-5130-bd6b-7d50e8aab0ba))
+    (pin "6"
+      (uuid e4106cb0-a28d-58b7-83de-d3f26101c472)))
+  (no_connect
+    (at 386.08 179.07)
+    (uuid b7ed916b-a12a-5f7c-b94c-ed33ae96d413))
+  (symbol
+    (lib_id "Device:L")
+    (at 349.25 176.53 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00e3d814-2467-5604-8d92-9e45603ffd7b)
+    (property "Reference" "L101"
+      (id 0)
+      (at 351.45 175.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uH"
+      (id 1)
+      (at 351.45 177.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
+      (id 2)
+      (at 349.25 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 349.25 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "SRN6045TA-100M"
+      (id 4)
+      (at 349.25 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 5fdb7a85-404a-5b9a-a133-80b8edcdb792))
+    (pin "2"
+      (uuid d24cdcc0-e292-54c5-aead-3a47f3f18905)))
+  (symbol
+    (lib_id "Device:D_Schottky")
+    (at 386.08 157.48 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 3a6ae96f-f0bf-538b-ab7d-b5f49653dc66)
+    (property "Reference" "D101"
+      (id 0)
+      (at 394.63 156.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SS34"
+      (id 1)
+      (at 394.63 158.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Diode_SMD:D_SMA"
+      (id 2)
+      (at 386.08 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 386.08 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid d5e41ded-f790-5462-a890-e6ff054edfe0))
+    (pin "2"
+      (uuid 46476c51-3e95-53c5-891e-37e2d6468dbb)))
+  (symbol
+    (lib_id "Device:R")
+    (at 379.73 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 1ead29e7-2c56-5ee1-a003-c922368b1151)
+    (property "Reference" "R101"
+      (id 0)
+      (at 381.93 200.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "115k 1%"
+      (id 1)
+      (at 381.93 202.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (id 2)
+      (at 379.73 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 379.73 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Note" "Vout = 0.6 V x (1 + R101/R102) = 7.5 V"
+      (id 4)
+      (at 379.73 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid b7223a80-1d18-5a85-b3a8-d3423e9fc7fb))
+    (pin "2"
+      (uuid 252a595b-05ea-592d-8cea-4dfe0f404ef2)))
+  (symbol
+    (lib_id "Device:R")
+    (at 372.11 203.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid d1f32d73-fe12-522b-ae76-9ee55a02984a)
+    (property "Reference" "R102"
+      (id 0)
+      (at 374.31 202.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k 1%"
+      (id 1)
+      (at 374.31 204.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (id 2)
+      (at 372.11 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 372.11 203.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 37211ef5-a661-515d-954d-64fbc6eca857))
+    (pin "2"
+      (uuid caea7b30-5ffc-5452-8282-c60503ee92f0)))
+  (symbol
+    (lib_id "Device:C")
+    (at 276.86 218.44 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 2b7c8e40-f717-5b92-85bd-d6e3af922c9e)
+    (property "Reference" "C107"
+      (id 0)
+      (at 279.06 217.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "22uF"
+      (id 1)
+      (at 279.06 219.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+      (id 2)
+      (at 276.86 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 276.86 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid df1e88f8-15f4-58a9-a032-b06b04bd5bfa))
+    (pin "2"
+      (uuid 53b52a90-e909-5e95-a30c-c0b8af97855f)))
+  (symbol
+    (lib_id "Device:C")
+    (at 373.38 134.62 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid dec91574-3852-5b11-97f7-201d0e228304)
+    (property "Reference" "C108"
+      (id 0)
+      (at 375.58 133.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "22uF 16V"
+      (id 1)
+      (at 375.58 135.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+      (id 2)
+      (at 373.38 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 373.38 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid d75d5da2-045f-54f2-835a-7a4bd6de32dc))
+    (pin "2"
+      (uuid 72b494a3-cde9-5735-a961-8cebd3bcb777)))
+  (symbol
+    (lib_id "Device:C")
+    (at 356.87 142.24 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid d897b5bf-b775-5ec6-a540-d3c828beeafd)
+    (property "Reference" "C109"
+      (id 0)
+      (at 359.07 141.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "22uF 16V"
+      (id 1)
+      (at 359.07 143.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+      (id 2)
+      (at 356.87 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 356.87 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 956650e8-5a03-5150-bbef-e48c27fcd96f))
+    (pin "2"
+      (uuid e6b43042-681a-5b4f-80ca-ecbbd2b597bb)))
+  (symbol
+    (lib_id "Device:R")
+    (at 397.51 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 8a7c4b5a-ac12-51fc-aaf3-1002b806c381)
+    (property "Reference" "R103"
+      (id 0)
+      (at 399.71 184.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100k"
+      (id 1)
+      (at 399.71 186.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (id 2)
+      (at 397.51 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 397.51 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid c7aa06a3-2b4f-5985-8efe-c3d5f862f5e9))
+    (pin "2"
+      (uuid 7b9f5355-ebd8-5c57-97f4-c30428a15e5d)))
+  (symbol
+    (lib_id "Device:Q_PMOS_GSD")
+    (at 165.1 39.37 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 06db8d05-4747-5696-a119-a5078f8f02db)
+    (property "Reference" "Q101"
+      (id 0)
+      (at 169.84 38.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "AO3401A"
+      (id 1)
+      (at 169.84 40.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (id 2)
+      (at 165.1 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 165.1 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid d0dfe8dc-b5e4-5c98-8a5a-e5d0c5e169bd))
+    (pin "2"
+      (uuid 719d9f39-ba20-5302-9408-7b53bf364e51))
+    (pin "3"
+      (uuid f8679ade-3e20-533b-bfcd-058d662edb1e)))
+  (symbol
+    (lib_id "Device:R")
+    (at 149.86 38.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 68611c4a-363f-5c5d-8c75-ec4c4c2a29ee)
+    (property "Reference" "R104"
+      (id 0)
+      (at 152.06 37.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100k"
+      (id 1)
+      (at 152.06 39.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (id 2)
+      (at 149.86 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 149.86 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid e5d549bf-a4d5-50dd-8737-348a39a12fa8))
+    (pin "2"
+      (uuid 81ec21cc-da0b-53cb-b16a-66e3ae5e0e04)))
+  (symbol
+    (lib_id "Device:Q_NMOS_GSD")
+    (at 39.37 109.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid b0a2eaa2-ff8c-59c9-b6cb-eacbe461ec2e)
+    (property "Reference" "Q102"
+      (id 0)
+      (at 44.11 108.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2N7002"
+      (id 1)
+      (at 44.11 110.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (id 2)
+      (at 39.37 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 39.37 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 8ea3efa5-c25d-554a-a997-05aa71ff4dee))
+    (pin "2"
+      (uuid 2ea1b9bd-60e9-5723-a952-64f49d5d7b0f))
+    (pin "3"
+      (uuid c4a027ae-c486-5fb9-b195-4d888cab7dbf)))
+  (symbol
+    (lib_id "Device:R")
+    (at 49.53 106.68 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 5755e592-b2ed-5546-97a9-631f783d8a87)
+    (property "Reference" "R105"
+      (id 0)
+      (at 51.73 105.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100k"
+      (id 1)
+      (at 51.73 107.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (id 2)
+      (at 49.53 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 49.53 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 61c251fb-c617-5b4d-a124-ef07d6894b88))
+    (pin "2"
+      (uuid b05e2b1a-9e16-5af1-8b68-0abd3d396f96)))
+  (symbol
+    (lib_id "Device:C")
+    (at 184.15 38.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 66f64c2a-7b7e-5af4-9a15-c5f07d56f10e)
+    (property "Reference" "C110"
+      (id 0)
+      (at 186.35 37.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF"
+      (id 1)
+      (at 186.35 39.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (id 2)
+      (at 184.15 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 184.15 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 82e2c94f-9a0d-506a-b6f3-150138ef816c))
+    (pin "2"
+      (uuid 15c73b6c-53bb-5f4a-ab30-df3ef67a8f67)))
+  (symbol
+    (lib_id "Device:Q_PMOS_GSD")
+    (at 44.45 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 83071b11-b095-570c-8e89-c8100936286d)
+    (property "Reference" "Q103"
+      (id 0)
+      (at 49.19 146.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "AO3401A"
+      (id 1)
+      (at 49.19 148.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (id 2)
+      (at 44.45 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 44.45 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 35e4a240-66e2-5668-83fe-c889f8e3350e))
+    (pin "2"
+      (uuid b71ca961-3f34-5927-ba77-e842226c33b6))
+    (pin "3"
+      (uuid a6426b9b-4bca-5818-a0e3-2134e79e2be8)))
+  (symbol
+    (lib_id "Device:R")
+    (at 17.78 146.05 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 91843ef8-3ca3-57e2-8a80-4fccb5bc870f)
+    (property "Reference" "R106"
+      (id 0)
+      (at 19.98 145.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100k"
+      (id 1)
+      (at 19.98 147.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (id 2)
+      (at 17.78 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 17.78 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid bf4d8fff-3d44-54be-82f7-7a22df546032))
+    (pin "2"
+      (uuid 6af21ad2-38db-5ca0-8f0d-9ed546597e05)))
+  (symbol
+    (lib_id "Device:C")
+    (at 54.61 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 7c62c511-37d1-5adc-b9a1-40f92fb9c770)
+    (property "Reference" "C111"
+      (id 0)
+      (at 56.81 146.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1uF"
+      (id 1)
+      (at 56.81 148.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (id 2)
+      (at 54.61 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 54.61 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid f772dc47-04c7-5a79-ad2d-cd62d063d415))
+    (pin "2"
+      (uuid dd59092b-0f51-547c-bc25-330bfd719f71)))
+  (wire
+    (pts
+      (xy 278.13 241.3)
+      (xy 275.59 241.3))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 82066400-e5a7-5402-80d3-88aa8c8db507))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 275.59 241.3 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid c4efa8ad-fe0e-51e5-93c8-e99b9bc731e3)
+    (property "Reference" "#PWRPO001"
+      (id 0)
+      (at 275.59 241.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 271.39 241.3 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 275.59 241.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 275.59 241.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 06c87d07-b0e6-54a8-85bc-0dec30f0ce9c)))
+  (wire
+    (pts
+      (xy 278.13 243.84)
+      (xy 275.59 243.84))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 567a6887-0ca4-5a00-a7ad-89bb6745c162))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3")
+    (at 275.59 243.84 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 22ff17e3-743b-5454-bf8e-8d6e5f93a49c)
+    (property "Reference" "#PWRPO002"
+      (id 0)
+      (at 275.59 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3"
+      (id 1)
+      (at 271.39 243.84 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 275.59 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 275.59 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid bef79cf0-dcd7-5f67-9e81-8e65e9e32d89)))
+  (wire
+    (pts
+      (xy 278.13 246.38)
+      (xy 275.59 246.38))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid b6f42eb3-bc21-507e-b6b8-1fd0cd1f5c9e))
+  (symbol
+    (lib_id "power:GND")
+    (at 275.59 246.38 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 53193b74-7dda-5b3e-aca9-93a02f60a28d)
+    (property "Reference" "#PWRPO003"
+      (id 0)
+      (at 275.59 246.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 271.39 246.38 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 275.59 246.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 275.59 246.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 9f787e96-ff8e-5c49-9345-6929efb6d16e)))
+  (wire
+    (pts
+      (xy 278.13 248.92)
+      (xy 275.59 248.92))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 87a02d4b-7989-5805-869b-4ec7ccaa3e29))
+  (symbol
+    (lib_id "power:GND")
+    (at 275.59 248.92 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 56dfb8fd-7ec0-5705-b264-c3ead9a55c39)
+    (property "Reference" "#PWRPO004"
+      (id 0)
+      (at 275.59 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 271.39 248.92 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 275.59 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 275.59 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid b059c725-f109-543b-a5ee-763dbe22f718)))
+  (wire
+    (pts
+      (xy 260.35 233.68)
+      (xy 260.35 231.14))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 59b8cc94-8c76-5bdc-821b-f4ae51e32c97))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 260.35 231.14 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid a7da6b4c-87e0-5e8e-9f02-f7ed64e8c812)
+    (property "Reference" "#PWRPO005"
+      (id 0)
+      (at 260.35 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 260.35 226.94 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 260.35 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 260.35 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid eb5cb06b-8bb4-56da-aa24-0dbc20bf7dbc)))
+  (wire
+    (pts
+      (xy 260.35 241.3)
+      (xy 260.35 243.84))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid c3266304-4ec2-52d4-b614-a66ad1913f86))
+  (symbol
+    (lib_id "power:GND")
+    (at 260.35 243.84 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 2bc7650e-ffde-5791-9b87-db9a16130898)
+    (property "Reference" "#PWRPO006"
+      (id 0)
+      (at 260.35 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 260.35 248.04 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 260.35 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 260.35 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 707e4b40-ca76-5e35-81cf-504375ad07ed)))
+  (wire
+    (pts
+      (xy 285.75 229.87)
+      (xy 285.75 227.33))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 7dc38845-d8f3-5b86-a6f1-dec59b776d5a))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 285.75 227.33 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid bcf153b0-2d69-5d9c-bc2e-0d47f983597d)
+    (property "Reference" "#PWRPO007"
+      (id 0)
+      (at 285.75 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 285.75 223.13 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 285.75 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 285.75 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 74ed1f40-dd3b-5118-ab66-0545347c8425)))
+  (wire
+    (pts
+      (xy 285.75 237.49)
+      (xy 285.75 240.03))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid e8a41742-c3cb-52be-87ac-7988fd0ef704))
+  (symbol
+    (lib_id "power:GND")
+    (at 285.75 240.03 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid f58cb1d7-b8bf-5240-87b5-f122cbacf6ff)
+    (property "Reference" "#PWRPO008"
+      (id 0)
+      (at 285.75 240.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 285.75 244.23 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 285.75 240.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 285.75 240.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid b5a709cd-57d9-5180-9a3c-1d01483bfaba)))
+  (wire
+    (pts
+      (xy 302.26 227.33)
+      (xy 302.26 224.79))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 09580ab5-1390-5d55-abc7-91551886f8ee))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3")
+    (at 302.26 224.79 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 4e15332c-d4c8-5df0-af25-3483a5abc56d)
+    (property "Reference" "#PWRPO009"
+      (id 0)
+      (at 302.26 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3"
+      (id 1)
+      (at 302.26 220.59 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 302.26 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 302.26 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid e1754bda-2580-5222-bea0-72f94b86ca72)))
+  (wire
+    (pts
+      (xy 302.26 234.95)
+      (xy 302.26 237.49))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 94b7fab0-35aa-5ddc-8e1e-25999bb7f73e))
+  (symbol
+    (lib_id "power:GND")
+    (at 302.26 237.49 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 790ea630-aadf-5e81-a209-f697a03b15d4)
+    (property "Reference" "#PWRPO010"
+      (id 0)
+      (at 302.26 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 302.26 241.69 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 302.26 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 302.26 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid afe13886-998c-5b7b-badf-08b868385335)))
+  (wire
+    (pts
+      (xy 242.57 59.69)
+      (xy 240.03 59.69))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid c4780ecb-08d5-5887-b635-f7378da4eb57))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 240.03 59.69 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 3b514854-b178-58f9-9b5d-2f36614c37f2)
+    (property "Reference" "#PWRPO011"
+      (id 0)
+      (at 240.03 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 235.83 59.69 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 240.03 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 240.03 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid d947082b-02c1-5ec5-ba2b-80db9774f55e)))
+  (wire
+    (pts
+      (xy 242.57 62.23)
+      (xy 240.03 62.23))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 5b495c55-2471-57c2-9e46-2d03a224c9fd))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 240.03 62.23 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid d160e535-7ad3-5524-b884-e18c10f5480c)
+    (property "Reference" "#PWRPO012"
+      (id 0)
+      (at 240.03 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 235.83 62.23 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 240.03 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 240.03 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 44db214d-70b8-5874-8cd1-eb14026ad75e)))
+  (wire
+    (pts
+      (xy 242.57 64.77)
+      (xy 240.03 64.77))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 9aa10b9a-6810-5aad-a565-a21d2787bab1))
+  (symbol
+    (lib_id "power:GND")
+    (at 240.03 64.77 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 7fa0ed9f-d02b-5ef6-8279-8d2e2da7b626)
+    (property "Reference" "#PWRPO013"
+      (id 0)
+      (at 240.03 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 235.83 64.77 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 240.03 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 240.03 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 0f2c6c79-4153-5255-bde8-be7965a872d1)))
+  (wire
+    (pts
+      (xy 257.81 59.69)
+      (xy 260.35 59.69))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 0692899e-80c0-56bd-98f4-ed19101e1d84))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_RF")
+    (at 260.35 59.69 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 3e3ca3d0-4695-5d51-97ad-a3df5d06cd01)
+    (property "Reference" "#PWRPO014"
+      (id 0)
+      (at 260.35 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_RF"
+      (id 1)
+      (at 264.55 59.69 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 260.35 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 260.35 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 6e9d5d87-26fc-5436-868d-665f92839aa3)))
+  (wire
+    (pts
+      (xy 252.73 233.68)
+      (xy 252.73 231.14))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid e6805a00-37c6-54cc-b474-763d1b1b2ab4))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 252.73 231.14 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid c9120df7-8c8c-5eee-9ab5-c86d7abd49df)
+    (property "Reference" "#PWRPO015"
+      (id 0)
+      (at 252.73 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 252.73 226.94 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 252.73 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 252.73 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 416ddc9d-e2d1-5b14-8c46-f2ede02e2c39)))
+  (wire
+    (pts
+      (xy 252.73 241.3)
+      (xy 252.73 243.84))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 6c774a15-47f8-5dff-840d-1c113a941d0f))
+  (symbol
+    (lib_id "power:GND")
+    (at 252.73 243.84 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 8d629706-e331-52a8-ba10-dd8befb3292e)
+    (property "Reference" "#PWRPO016"
+      (id 0)
+      (at 252.73 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 252.73 248.04 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 252.73 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 252.73 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid f316f0bd-fdf7-5a10-90dd-800cac230c6f)))
+  (wire
+    (pts
+      (xy 274.32 52.07)
+      (xy 274.32 49.53))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 9689e7cf-a483-5b11-9d22-efc71f79c035))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_RF")
+    (at 274.32 49.53 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid af5541e8-f8f9-5cc8-8a6b-b959e6ef9e2b)
+    (property "Reference" "#PWRPO017"
+      (id 0)
+      (at 274.32 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_RF"
+      (id 1)
+      (at 274.32 45.33 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 274.32 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 274.32 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 66eafaa7-65a0-58b1-a7ab-0a4127751b42)))
+  (wire
+    (pts
+      (xy 274.32 59.69)
+      (xy 274.32 62.23))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid a0f43752-dd21-51e1-b1b2-ebddd5d0b196))
+  (symbol
+    (lib_id "power:GND")
+    (at 274.32 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 6bf9e28a-fcf2-5be1-afdc-a85d9e8a9895)
+    (property "Reference" "#PWRPO018"
+      (id 0)
+      (at 274.32 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 274.32 66.43 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 274.32 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 274.32 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 6b750d19-4692-5034-8f4e-262b3213dd50)))
+  (wire
+    (pts
+      (xy 226.06 44.45)
+      (xy 226.06 41.91))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 921e2964-c63a-5f86-b1a5-0b7e14b8cb36))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_RF")
+    (at 226.06 41.91 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid b6ab1551-31e9-5a57-afda-f94055bbbad9)
+    (property "Reference" "#PWRPO019"
+      (id 0)
+      (at 226.06 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_RF"
+      (id 1)
+      (at 226.06 37.71 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 226.06 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 226.06 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 1e897f82-caaa-5fbf-94b7-6abb80708070)))
+  (wire
+    (pts
+      (xy 226.06 52.07)
+      (xy 226.06 54.61))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid e216e6c2-96c1-5285-814a-e41d2043a5f3))
+  (symbol
+    (lib_id "power:GND")
+    (at 226.06 54.61 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 9ad29dec-de42-5cd0-842e-88d9c29f8eff)
+    (property "Reference" "#PWRPO020"
+      (id 0)
+      (at 226.06 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 226.06 58.81 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 226.06 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 226.06 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 9c4a62d2-5b98-57fb-9341-a048d66f9b25)))
+  (wire
+    (pts
+      (xy 370.84 173.99)
+      (xy 368.3 173.99))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 8bcbd12b-be72-52ce-add8-243bc3c7883b))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 368.3 173.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid c8b62820-33bf-53a9-ba6c-b4a3ea12b96c)
+    (property "Reference" "#PWRPO021"
+      (id 0)
+      (at 368.3 173.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 364.1 173.99 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 368.3 173.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 368.3 173.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 6d14f306-8eec-5a57-a0d0-4877d4f0bfdb)))
+  (wire
+    (pts
+      (xy 370.84 176.53)
+      (xy 368.3 176.53))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid c800778b-ac25-5eb7-bca4-eca4434ba288))
+  (global_label "BOOST_EN"
+    (shape bidirectional)
+    (at 368.3 176.53 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 9bb4d381-fd2e-5ef4-b983-68100903d3f4)
+    (property "Intersheet References" "${INTERSHEET_REFS}"
+      (id 4)
+      (at 368.3 176.53 0)
+      (effects
+        (font
+          (size 1 1)) hide)))
+  (wire
+    (pts
+      (xy 370.84 179.07)
+      (xy 368.3 179.07))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 01ac925b-05dd-5934-acef-23a3b2843cd8))
+  (symbol
+    (lib_id "power:GND")
+    (at 368.3 179.07 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 723f7ed2-fd02-5e40-b28c-3ba39d78dca1)
+    (property "Reference" "#PWRPO022"
+      (id 0)
+      (at 368.3 179.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 364.1 179.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 368.3 179.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 368.3 179.07 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 3221e8f2-b504-5f82-b6bc-466042fba5e0)))
+  (wire
+    (pts
+      (xy 349.25 172.72)
+      (xy 349.25 170.18))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 5fea9d9e-24f5-5cc5-a36f-299c8cd76f51))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 349.25 170.18 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid b006b81d-d9c4-5b9b-b135-2a74dad30640)
+    (property "Reference" "#PWRPO023"
+      (id 0)
+      (at 349.25 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 349.25 165.98 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 349.25 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 349.25 170.18 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 822e87f0-51d9-5017-9f2f-05890722db56)))
+  (wire
+    (pts
+      (xy 382.27 157.48)
+      (xy 379.73 157.48))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid eb4e5920-179a-5ebb-82c7-e8bd6a810a0b))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+7V5")
+    (at 379.73 157.48 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 0753170b-1c53-5eee-bd95-ee878f56e478)
+    (property "Reference" "#PWRPO024"
+      (id 0)
+      (at 379.73 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+7V5"
+      (id 1)
+      (at 375.53 157.48 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 379.73 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 379.73 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid e07411a5-c5df-54e9-b195-61b2b41138dd)))
+  (wire
+    (pts
+      (xy 379.73 198.12)
+      (xy 379.73 195.58))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid ffd3c918-f33f-5565-8fc2-f9cae7a1a3ae))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+7V5")
+    (at 379.73 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 0331f639-50f8-51fd-9ae9-99bd2ea04c6b)
+    (property "Reference" "#PWRPO025"
+      (id 0)
+      (at 379.73 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+7V5"
+      (id 1)
+      (at 379.73 191.38 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 379.73 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 379.73 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 61cf8efb-278b-564d-a684-4caf8a422d66)))
+  (wire
+    (pts
+      (xy 372.11 207.01)
+      (xy 372.11 209.55))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid dfbe6c4f-5cf4-56e4-85ad-9cb7e5425f9f))
+  (symbol
+    (lib_id "power:GND")
+    (at 372.11 209.55 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 7747a94d-3619-5c9f-8cea-fe20983311e9)
+    (property "Reference" "#PWRPO026"
+      (id 0)
+      (at 372.11 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 372.11 213.75 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 372.11 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 372.11 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 93c1ec8a-271a-5c9d-9b05-ba5b3f65b060)))
+  (wire
+    (pts
+      (xy 276.86 214.63)
+      (xy 276.86 212.09))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid b65045b3-2a78-5c4a-8ff9-381ac8614bcb))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 276.86 212.09 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 16d3d268-f265-5b6c-a5d0-72db11493253)
+    (property "Reference" "#PWRPO027"
+      (id 0)
+      (at 276.86 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 276.86 207.89 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 276.86 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 276.86 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 67cd5039-0253-5d03-b15c-adcb975c86ac)))
+  (wire
+    (pts
+      (xy 276.86 222.25)
+      (xy 276.86 224.79))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 6d2b565e-4e08-5b74-8b31-5e678f297d13))
+  (symbol
+    (lib_id "power:GND")
+    (at 276.86 224.79 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 72b85f10-53c6-5671-83a4-0dedd28fa248)
+    (property "Reference" "#PWRPO028"
+      (id 0)
+      (at 276.86 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 276.86 228.99 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 276.86 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 276.86 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 527c24e6-a5fb-55b5-bf56-93f1e0a42775)))
+  (wire
+    (pts
+      (xy 373.38 130.81)
+      (xy 373.38 128.27))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 98c6a17b-2f31-59ac-95d6-ddb34269bf52))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+7V5")
+    (at 373.38 128.27 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid dafc9de9-c399-55c6-be42-a69fcb6a08ef)
+    (property "Reference" "#PWRPO029"
+      (id 0)
+      (at 373.38 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+7V5"
+      (id 1)
+      (at 373.38 124.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 373.38 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 373.38 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 82d632ee-e16c-5cdd-bacf-91141e7bde8e)))
+  (wire
+    (pts
+      (xy 373.38 138.43)
+      (xy 373.38 140.97))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 72757979-0cac-53ae-9dc0-d7a188f7defb))
+  (symbol
+    (lib_id "power:GND")
+    (at 373.38 140.97 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 4b0a584a-fde9-530d-898e-2505de68c795)
+    (property "Reference" "#PWRPO030"
+      (id 0)
+      (at 373.38 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 373.38 145.17 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 373.38 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 373.38 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid ebefc8ae-0247-5d7c-8509-46c79bb6e929)))
+  (wire
+    (pts
+      (xy 356.87 138.43)
+      (xy 356.87 135.89))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid be0b64fe-61b0-5caa-aeb5-3798c0183217))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+7V5")
+    (at 356.87 135.89 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 05804028-8f2f-5165-bcc5-75d3bf5586f9)
+    (property "Reference" "#PWRPO031"
+      (id 0)
+      (at 356.87 135.89 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+7V5"
+      (id 1)
+      (at 356.87 131.69 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 356.87 135.89 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 356.87 135.89 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 2bb9db75-abd3-5e85-8872-aab02e0903b0)))
+  (wire
+    (pts
+      (xy 356.87 146.05)
+      (xy 356.87 148.59))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid f14868ea-f896-59ce-8091-9f5466482cb4))
+  (symbol
+    (lib_id "power:GND")
+    (at 356.87 148.59 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 11630e6b-a668-58bd-bf0a-2bb89a6d7490)
+    (property "Reference" "#PWRPO032"
+      (id 0)
+      (at 356.87 148.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 356.87 152.79 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 356.87 148.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 356.87 148.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 78fe6dce-597d-590d-bce8-022c9c9e7987)))
+  (wire
+    (pts
+      (xy 397.51 181.61)
+      (xy 397.51 179.07))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 0b874f9d-cc8c-56ac-98ba-53de32757242))
+  (global_label "BOOST_EN"
+    (shape bidirectional)
+    (at 397.51 179.07 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 09a78e20-8728-510e-8f47-44319242bc4b)
+    (property "Intersheet References" "${INTERSHEET_REFS}"
+      (id 4)
+      (at 397.51 179.07 0)
+      (effects
+        (font
+          (size 1 1)) hide)))
+  (wire
+    (pts
+      (xy 397.51 189.23)
+      (xy 397.51 191.77))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid b1b15254-5de8-584c-9e1d-4720fc108609))
+  (symbol
+    (lib_id "power:GND")
+    (at 397.51 191.77 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 28669950-9c2e-51e7-a618-cfb3b89bc88c)
+    (property "Reference" "#PWRPO033"
+      (id 0)
+      (at 397.51 191.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 397.51 195.97 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 397.51 191.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 397.51 191.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid e743ff42-f742-5579-8def-9cf776d0179c)))
+  (wire
+    (pts
+      (xy 167.64 44.45)
+      (xy 167.64 46.99))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid c5448293-a1f7-560c-bba9-7008fd7b367c))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 167.64 46.99 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid a9ea2db2-05d3-5386-a12f-d6f1a63c9abb)
+    (property "Reference" "#PWRPO034"
+      (id 0)
+      (at 167.64 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 167.64 51.19 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 167.64 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 167.64 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid cd98cfae-e7e2-5c59-a0e1-7495e7817307)))
+  (wire
+    (pts
+      (xy 167.64 34.29)
+      (xy 167.64 31.75))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 7bef5463-9abc-5377-9b0a-787e1403b927))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V_DRV")
+    (at 167.64 31.75 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 034d6a7a-11b2-5d58-9299-d09fa6a0c041)
+    (property "Reference" "#PWRPO035"
+      (id 0)
+      (at 167.64 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V_DRV"
+      (id 1)
+      (at 167.64 27.55 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 167.64 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 167.64 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 168b4eb2-542e-5838-9d04-c55f20043c7d)))
+  (wire
+    (pts
+      (xy 149.86 34.29)
+      (xy 149.86 31.75))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid cfb63de1-7c27-57f7-a447-baea8916ff49))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 149.86 31.75 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid eed9a32c-1d82-553d-829d-7138bb736d9e)
+    (property "Reference" "#PWRPO036"
+      (id 0)
+      (at 149.86 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 149.86 27.55 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 149.86 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 149.86 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 0692ed07-f9e0-51e0-a38d-aa2b601b15b8)))
+  (wire
+    (pts
+      (xy 34.29 109.22)
+      (xy 31.75 109.22))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 9ba3086d-f654-5c29-8f69-69545fbd4c30))
+  (global_label "DRV_EN"
+    (shape bidirectional)
+    (at 31.75 109.22 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 886e15ce-259a-531e-b2a5-6812af433c97)
+    (property "Intersheet References" "${INTERSHEET_REFS}"
+      (id 4)
+      (at 31.75 109.22 0)
+      (effects
+        (font
+          (size 1 1)) hide)))
+  (wire
+    (pts
+      (xy 41.91 114.3)
+      (xy 41.91 116.84))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 153d9ddc-f05b-5666-bdf4-88e2a45da9ac))
+  (symbol
+    (lib_id "power:GND")
+    (at 41.91 116.84 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 5891deef-ab73-51f2-ae40-6acd1c2644e3)
+    (property "Reference" "#PWRPO037"
+      (id 0)
+      (at 41.91 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 41.91 121.04 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 41.91 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 41.91 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 0eef5465-a4ff-5d5c-ab94-046f1817b503)))
+  (wire
+    (pts
+      (xy 49.53 102.87)
+      (xy 49.53 100.33))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 9e337d20-d915-5cd3-9517-cc076f2390bf))
+  (global_label "DRV_EN"
+    (shape bidirectional)
+    (at 49.53 100.33 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid f04ae2e9-a6a0-5e56-8682-ca4557d58764)
+    (property "Intersheet References" "${INTERSHEET_REFS}"
+      (id 4)
+      (at 49.53 100.33 0)
+      (effects
+        (font
+          (size 1 1)) hide)))
+  (wire
+    (pts
+      (xy 49.53 110.49)
+      (xy 49.53 113.03))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid fdb520f7-e33a-5bc0-81da-98bd80baaeb9))
+  (symbol
+    (lib_id "power:GND")
+    (at 49.53 113.03 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 60f02dde-56b7-5cbe-92e8-c3248bbeafb8)
+    (property "Reference" "#PWRPO038"
+      (id 0)
+      (at 49.53 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 49.53 117.23 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 49.53 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 49.53 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 4565eb52-7b20-54c8-b353-c025da0873df)))
+  (wire
+    (pts
+      (xy 184.15 34.29)
+      (xy 184.15 31.75))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 6ff8065f-4363-5c6b-8d7c-1571eb2688e3))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V_DRV")
+    (at 184.15 31.75 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 74851e09-62cf-53a1-af3f-e54dbd5d3e25)
+    (property "Reference" "#PWRPO039"
+      (id 0)
+      (at 184.15 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V_DRV"
+      (id 1)
+      (at 184.15 27.55 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 184.15 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 184.15 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid f4623139-a6f3-50f1-a27d-1b9f69fcd39f)))
+  (wire
+    (pts
+      (xy 184.15 41.91)
+      (xy 184.15 44.45))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid b75986fd-9b40-5f31-b1c6-3e7760575f64))
+  (symbol
+    (lib_id "power:GND")
+    (at 184.15 44.45 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid f741e98b-f73d-5136-9a17-cc4d0c3c0644)
+    (property "Reference" "#PWRPO040"
+      (id 0)
+      (at 184.15 44.45 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 184.15 48.65 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 184.15 44.45 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 184.15 44.45 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 11b4d174-4105-50ab-b74d-958c5266e052)))
+  (wire
+    (pts
+      (xy 39.37 147.32)
+      (xy 36.83 147.32))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 604b7e94-a444-5cd3-a38f-eb909ba2d7d6))
+  (global_label "LNA_EN_N"
+    (shape bidirectional)
+    (at 36.83 147.32 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 1cfbcaa2-ff08-5096-87a1-7180ec2832fc)
+    (property "Intersheet References" "${INTERSHEET_REFS}"
+      (id 4)
+      (at 36.83 147.32 0)
+      (effects
+        (font
+          (size 1 1)) hide)))
+  (wire
+    (pts
+      (xy 46.99 152.4)
+      (xy 46.99 154.94))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid e6f305e4-078e-5851-ae1b-96d6868975fb))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_RF")
+    (at 46.99 154.94 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 37c72311-3de4-5559-bc93-31138ebbbe90)
+    (property "Reference" "#PWRPO041"
+      (id 0)
+      (at 46.99 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_RF"
+      (id 1)
+      (at 46.99 159.14 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 46.99 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 46.99 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 2b910473-119b-541b-8499-a9de52487231)))
+  (wire
+    (pts
+      (xy 46.99 142.24)
+      (xy 46.99 139.7))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 81808d2f-5e07-5d18-8d0f-d33e6ff8545a))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_LNA")
+    (at 46.99 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid bd84ecb7-94b8-5a7b-b00f-f84598c59178)
+    (property "Reference" "#PWRPO042"
+      (id 0)
+      (at 46.99 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_LNA"
+      (id 1)
+      (at 46.99 135.5 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 46.99 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 46.99 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 3bdd56da-c686-5f18-a672-466e5015c514)))
+  (wire
+    (pts
+      (xy 17.78 142.24)
+      (xy 17.78 139.7))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid d1b98f43-4c1f-5637-aaf9-5663e94dca60))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_RF")
+    (at 17.78 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 273d6a25-0170-59fa-a56e-11689f9374df)
+    (property "Reference" "#PWRPO043"
+      (id 0)
+      (at 17.78 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_RF"
+      (id 1)
+      (at 17.78 135.5 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 17.78 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 17.78 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 240f50da-20c7-57ed-bf99-c6cb69f96d9a)))
+  (wire
+    (pts
+      (xy 17.78 149.86)
+      (xy 17.78 152.4))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid a58350d6-c611-5a42-bed3-962668e9ae4d))
+  (global_label "LNA_EN_N"
+    (shape bidirectional)
+    (at 17.78 152.4 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 2e69630a-032d-5b31-8fd4-ed6459df4240)
+    (property "Intersheet References" "${INTERSHEET_REFS}"
+      (id 4)
+      (at 17.78 152.4 0)
+      (effects
+        (font
+          (size 1 1)) hide)))
+  (wire
+    (pts
+      (xy 54.61 143.51)
+      (xy 54.61 140.97))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 25354be2-08b6-5bdc-9654-9e20ed091538))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_LNA")
+    (at 54.61 140.97 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 0686639a-89c0-577f-92f6-69b758420132)
+    (property "Reference" "#PWRPO044"
+      (id 0)
+      (at 54.61 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_LNA"
+      (id 1)
+      (at 54.61 136.77 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 54.61 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 54.61 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid fa938233-8df6-5b3b-bd24-b20b5f8ce616)))
+  (wire
+    (pts
+      (xy 54.61 151.13)
+      (xy 54.61 153.67))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 4d552d03-0756-51db-98e8-bd854f40b6a5))
+  (symbol
+    (lib_id "power:GND")
+    (at 54.61 153.67 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 475e53c9-0a39-5de5-8ed7-5d794b911b42)
+    (property "Reference" "#PWRPO045"
+      (id 0)
+      (at 54.61 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 54.61 157.87 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 54.61 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 54.61 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 57372197-0d18-50cb-9611-65862bf15af7)))
+  (wire
+    (pts
+      (xy 393.7 173.99)
+      (xy 393.7 157.48))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 94a688f3-87ec-5824-8d35-f4caa01dd1ba))
+  (wire
+    (pts
+      (xy 393.7 157.48)
+      (xy 389.89 157.48))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 50e6b3f2-0219-5962-8a40-6047433fc0ae))
+  (wire
+    (pts
+      (xy 386.08 173.99)
+      (xy 389.89 173.99))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 7f09d2a1-7564-58bc-9724-a4e4259c161c))
+  (wire
+    (pts
+      (xy 389.89 173.99)
+      (xy 393.7 173.99))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 7a233fe2-33df-5f25-b6c8-a133b90434c1))
+  (junction
+    (at 389.89 173.99)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 743aba38-8537-55df-a3b2-bfd9270135d3))
+  (wire
+    (pts
+      (xy 389.89 173.99)
+      (xy 389.89 184.15))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 1468c553-af80-5341-8676-7adc8f634234))
+  (wire
+    (pts
+      (xy 389.89 184.15)
+      (xy 349.25 184.15))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 37199862-0eee-5545-821e-1892e8ac4aac))
+  (wire
+    (pts
+      (xy 349.25 184.15)
+      (xy 349.25 180.34))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 2e503b15-7b23-53c2-aa1e-efc2bbb2ec6f))
+  (wire
+    (pts
+      (xy 386.08 176.53)
+      (xy 391.16 176.53))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 926c65db-2375-5941-83c6-e8e21b8162c2))
+  (wire
+    (pts
+      (xy 391.16 176.53)
+      (xy 391.16 189.23))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid f631326e-dcb0-5d99-bbdc-851c43359595))
+  (wire
+    (pts
+      (xy 372.11 189.23)
+      (xy 372.11 199.39))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 881a80be-687c-5d33-99ef-3d400834152a))
+  (wire
+    (pts
+      (xy 391.16 189.23)
+      (xy 375.92 189.23))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 708590da-b21b-504a-984d-a57058ee2dae))
+  (wire
+    (pts
+      (xy 375.92 189.23)
+      (xy 372.11 189.23))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid bfa42225-3de1-52ff-b94a-bc232a2750f7))
+  (junction
+    (at 375.92 189.23)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid ac27b4a9-a270-5fe9-9dcd-b1f9350f690b))
+  (wire
+    (pts
+      (xy 375.92 189.23)
+      (xy 375.92 209.55))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 06c5ea8b-02c7-51a5-b178-34f8f3af2e0a))
+  (wire
+    (pts
+      (xy 375.92 209.55)
+      (xy 379.73 209.55))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 07e6e0ef-fe83-5884-83d7-a9e76f70ff68))
+  (wire
+    (pts
+      (xy 379.73 209.55)
+      (xy 379.73 205.74))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 5578434d-b39c-547e-bbff-d1d7689f650b))
+  (wire
+    (pts
+      (xy 160.02 39.37)
+      (xy 153.67 39.37))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid bc6ab709-6537-5a98-8e5d-c219b4f81a44))
+  (wire
+    (pts
+      (xy 153.67 39.37)
+      (xy 153.67 45.72))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 9cd595d3-91c7-575a-9cfb-b2a3ff158046))
+  (wire
+    (pts
+      (xy 153.67 45.72)
+      (xy 149.86 45.72))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid e70b0ad2-f7cb-5aba-a4b3-2d4ef8579b44))
+  (wire
+    (pts
+      (xy 149.86 45.72)
+      (xy 149.86 41.91))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid c6bb94d5-b49b-5070-bc0f-706f66382371))
+  (junction
+    (at 149.86 45.72)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 7ceff53c-da18-55f0-825f-2615a408d33f))
+  (wire
+    (pts
+      (xy 149.86 45.72)
+      (xy 41.91 45.72))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 6d2ac1a4-fad6-5b3c-b80d-49064d8c58de))
+  (wire
+    (pts
+      (xy 41.91 45.72)
+      (xy 41.91 104.14))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 392ee7b6-24e2-5440-9efc-16ebf69742c7))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 30.48 251.46 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 1444bb22-6658-5ac3-8a09-1f4d6871c71f)
+    (property "Reference" "#FLG101"
+      (id 0)
+      (at 30.48 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (id 1)
+      (at 30.48 247.26 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 30.48 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 30.48 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 120b3c6a-a9ec-52f5-aa32-bfb08be48952)))
+  (wire
+    (pts
+      (xy 30.48 251.46)
+      (xy 30.48 254))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid cd3ad288-7004-5cc7-8399-733c8a85a8e5))
+  (symbol
+    (lib_id "power:GND")
+    (at 30.48 254 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 1e7fa7d8-67dd-5da2-9378-47272e49bc28)
+    (property "Reference" "#PWRPO046"
+      (id 0)
+      (at 30.48 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (id 1)
+      (at 30.48 258.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 30.48 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 30.48 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 2a125423-eddd-55ce-b1b9-f0cf7da59cba)))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 54.61 251.46 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid f4e23de9-5706-50ea-9d32-f91c944eb3c9)
+    (property "Reference" "#FLG102"
+      (id 0)
+      (at 54.61 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (id 1)
+      (at 54.61 247.26 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 54.61 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 54.61 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 2e639434-2deb-5de3-9c69-63beb68f270c)))
+  (wire
+    (pts
+      (xy 54.61 251.46)
+      (xy 54.61 254))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid a0ec10b2-ff8f-5ac5-a37d-b7cc3de7b07a))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V")
+    (at 54.61 254 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 46c81d9d-0b51-5605-8669-cf9e05c36d1b)
+    (property "Reference" "#PWRPO047"
+      (id 0)
+      (at 54.61 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V"
+      (id 1)
+      (at 54.61 258.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 54.61 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 54.61 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 7d3e9f94-32a7-5b2f-8d7e-7873b9be9146)))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 80.01 251.46 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid d9d89656-fbf9-5f7e-b7aa-0a4a7111eef9)
+    (property "Reference" "#FLG103"
+      (id 0)
+      (at 80.01 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (id 1)
+      (at 80.01 247.26 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 80.01 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 80.01 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid a9e57d7a-da0a-515f-b9c5-8144fed04333)))
+  (wire
+    (pts
+      (xy 80.01 251.46)
+      (xy 80.01 254))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 018129b5-44de-5097-8bcc-d846ced7aadd))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3")
+    (at 80.01 254 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 4dc94c15-b293-5c59-a303-e01be5ac3390)
+    (property "Reference" "#PWRPO048"
+      (id 0)
+      (at 80.01 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3"
+      (id 1)
+      (at 80.01 258.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 80.01 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 80.01 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid de3bc866-ce11-578b-b2e7-d32f4e75dfbf)))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 105.41 251.46 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 435c69c6-edb7-5fe4-af7c-01e7a03266ae)
+    (property "Reference" "#FLG104"
+      (id 0)
+      (at 105.41 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (id 1)
+      (at 105.41 247.26 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 105.41 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 105.41 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid e14d0214-6145-5eda-91c7-ca13b4c10c01)))
+  (wire
+    (pts
+      (xy 105.41 251.46)
+      (xy 105.41 254))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 7f5f8941-60bc-5676-ad1f-f3a1fb3b2851))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+7V5")
+    (at 105.41 254 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 040f04f0-ae7e-52d7-aff7-f3eb8d10ea5d)
+    (property "Reference" "#PWRPO049"
+      (id 0)
+      (at 105.41 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+7V5"
+      (id 1)
+      (at 105.41 258.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 105.41 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 105.41 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 4dfab625-47ae-55a2-91fb-37ad6a65cbd3)))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 129.54 251.46 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 4accaa20-f703-571b-90f9-5d192a220986)
+    (property "Reference" "#FLG105"
+      (id 0)
+      (at 129.54 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (id 1)
+      (at 129.54 247.26 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 129.54 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 129.54 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 635fe497-83de-5fb9-8f03-0362110cbe29)))
+  (wire
+    (pts
+      (xy 129.54 251.46)
+      (xy 129.54 254))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 93c95f21-119b-5b52-b89a-5395e1d931e9))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+5V_DRV")
+    (at 129.54 254 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 8306cc44-e85a-58c0-8781-0beba5116847)
+    (property "Reference" "#PWRPO050"
+      (id 0)
+      (at 129.54 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+5V_DRV"
+      (id 1)
+      (at 129.54 258.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 129.54 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 129.54 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 8dce1cd1-5594-570d-bdfb-73f99fc97fa3)))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 154.94 251.46 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 7d0ef211-2a6a-5352-939b-2339f5f71f22)
+    (property "Reference" "#FLG106"
+      (id 0)
+      (at 154.94 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "PWR_FLAG"
+      (id 1)
+      (at 154.94 247.26 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 154.94 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 154.94 251.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid c0016e4a-6d16-5334-8eea-733f74a758e2)))
+  (wire
+    (pts
+      (xy 154.94 251.46)
+      (xy 154.94 254))
+    (stroke
+      (width 0)
+      (type default)
+      (color 0 0 0 0))
+    (uuid 329977fb-f1ff-5a2e-a0cc-d3042f6e4661))
+  (symbol
+    (lib_id "CubeSat_COMMS_PWR:+3V3_LNA")
+    (at 154.94 254 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (uuid 91e2823b-11cc-5383-8528-4e16cfafd8ef)
+    (property "Reference" "#PWRPO051"
+      (id 0)
+      (at 154.94 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+3V3_LNA"
+      (id 1)
+      (at 154.94 258.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (id 2)
+      (at 154.94 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (id 3)
+      (at 154.94 254 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid 5f9acf45-9bf5-5e6e-93e2-5eb4874d1a8f)))
+  (text "Power: 5V input, RF LDO, 7.5V boost, load switches"
+    (at 15 12 0)
+    (effects
+      (font
+        (size 2.5 2.5))
+      (justify left top))
+    (uuid 2b2ba06c-994e-597c-819a-067c21181a14)))

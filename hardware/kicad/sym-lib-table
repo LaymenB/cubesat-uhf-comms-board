@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "CubeSat_COMMS")(type "KiCad")(uri "${KIPRJMOD}/CubeSat_COMMS.kicad_sym")(options "")(descr "CubeSat COMMS custom symbols"))
+)

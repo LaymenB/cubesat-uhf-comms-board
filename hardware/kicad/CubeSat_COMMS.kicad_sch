@@ -1,0 +1,1927 @@
+(kicad_sch
+  (version 20211123)
+  (generator eeschema)
+  (uuid 0085f5fe-16b7-52b3-84c7-dbe2f8ce7662)
+  (paper "A3")
+  (title_block
+    (title "CubeSat_COMMS - Top level")
+    (date "2026-12-18")
+    (rev "A")
+    (comment 1 "1U CubeSat COMMS subsystem, 437.5 MHz, ADF7021-N + AFT05MS004N PA + NE85634 LNA")
+    (comment 2 "Hierarchical: 6 sheets"))
+  (lib_symbols)
+  (sheet
+    (at 30 60)
+    (size 100 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+      (color 0 0 0 0))
+    (fill
+      (color 0 0 0 0.0000))
+    (uuid 6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3)
+    (property "Sheet name" "Power"
+      (id 4)
+      (at 30 59.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheet file" "power.kicad_sch"
+      (id 5)
+      (at 30 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (text "Power: 5V input, RF LDO, 7.5V boost, load switches"
+    (at 32 64 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left top))
+    (uuid 7b328a19-0305-5a02-b83f-e61505083899))
+  (sheet
+    (at 155 60)
+    (size 100 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+      (color 0 0 0 0))
+    (fill
+      (color 0 0 0 0.0000))
+    (uuid c1fc0a2e-ef9d-5017-bc28-f368fa19850b)
+    (property "Sheet name" "MCU"
+      (id 4)
+      (at 155 59.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheet file" "mcu.kicad_sch"
+      (id 5)
+      (at 155 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (text "MSP430FR5994 MCU, flash, debug & bus UART"
+    (at 157 64 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left top))
+    (uuid 256288f2-0564-58a0-b09b-df4da9d7819b))
+  (sheet
+    (at 280 60)
+    (size 100 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+      (color 0 0 0 0))
+    (fill
+      (color 0 0 0 0.0000))
+    (uuid 8ba2f4a3-c111-5036-9f70-ed0fc0538836)
+    (property "Sheet name" "Radio"
+      (id 4)
+      (at 280 59.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheet file" "radio.kicad_sch"
+      (id 5)
+      (at 280 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (text "ADF7021-N transceiver, TCXO, loop filter, TX/RX matching"
+    (at 282 64 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left top))
+    (uuid bb7b2f57-5da2-5987-a501-2f693d08f986))
+  (sheet
+    (at 30 130)
+    (size 100 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+      (color 0 0 0 0))
+    (fill
+      (color 0 0 0 0.0000))
+    (uuid 43064c80-2379-5211-a1c3-e98ed408a6fa)
+    (property "Sheet name" "TX"
+      (id 4)
+      (at 30 129.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheet file" "tx.kicad_sch"
+      (id 5)
+      (at 30 170.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (text "TX chain: PHA-1+ driver, 3 dB pad, AFT05MS004N PA, 5th-order LPF"
+    (at 32 134 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left top))
+    (uuid d7089143-31ac-5d20-bed3-5437f8fe0300))
+  (sheet
+    (at 155 130)
+    (size 100 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+      (color 0 0 0 0))
+    (fill
+      (color 0 0 0 0.0000))
+    (uuid 1b68727e-cc17-51a3-8c96-2f1d5f4563f7)
+    (property "Sheet name" "RX"
+      (id 4)
+      (at 155 129.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheet file" "rx.kicad_sch"
+      (id 5)
+      (at 155 170.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (text "RX chain: NE85634 LNA"
+    (at 157 134 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left top))
+    (uuid ac38a977-a78d-5c08-aa5f-0646d7b39b88))
+  (sheet
+    (at 280 130)
+    (size 100 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+      (color 0 0 0 0))
+    (fill
+      (color 0 0 0 0.0000))
+    (uuid f6175560-da66-5019-89e7-c85af58b16c8)
+    (property "Sheet name" "FrontEnd"
+      (id 4)
+      (at 280 129.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheet file" "frontend.kicad_sch"
+      (id 5)
+      (at 280 170.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top))))
+  (text "PE4259 T/R switch and SMA antenna port"
+    (at 282 134 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left top))
+    (uuid 9f7a2ca9-90e8-5711-978b-61f1ce96778d))
+  (text "1U CubeSat COMMS subsystem - 437.5 MHz UHF, 90 x 96 mm, 2-layer FR-4 1.6 mm (JLCPCB)"
+    (at 30 205 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left top))
+    (uuid def45965-8298-5e07-b561-9d6a179a83bf))
+  (text "Signal flow TX: MSP430 -> ADF7021-N RFOUT -> PHA-1+ driver -> 3 dB pad -> AFT05MS004N PA -> 5th-order LPF -> PE4259 RF1 -> RFC -> J601 SMA"
+    (at 30 212 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left top))
+    (uuid 16384f9b-c72d-5bde-b1d6-04b2372473ff))
+  (text "Signal flow RX: J601 -> PE4259 RFC -> RF2 -> NE85634 LNA -> ADF7021-N RFIN"
+    (at 30 219 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left top))
+    (uuid 44a15d70-eb71-5595-9714-aea37202cab8))
+  (text "Matching values marked 'ADS' / 'N1-N6' are starting points - replace with the final ADS-optimised values."
+    (at 30 226 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left top))
+    (uuid 2afc7db7-0648-5659-a29d-e3009921930d))
+  (text "Nets cross sheets by global labels (same name = same net)."
+    (at 30 233 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left top))
+    (uuid f5959d0e-70d9-55e8-ad09-436bc8c3738c))
+  (text "CubeSat COMMS - top level"
+    (at 30 25 0)
+    (effects
+      (font
+        (size 4 4))
+      (justify left top))
+    (uuid f9fc78fb-f9ed-5f56-aba9-061c54e374d7))
+  (sheet_instances
+    (path "/"
+      (page "1"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3"
+      (page "2"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b"
+      (page "3"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836"
+      (page "4"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa"
+      (page "5"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7"
+      (page "6"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8"
+      (page "7")))
+  (symbol_instances
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/1444bb22-6658-5ac3-8a09-1f4d6871c71f"
+      (reference "#FLG101")
+      (unit 1)
+      (value "PWR_FLAG")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/f4e23de9-5706-50ea-9d32-f91c944eb3c9"
+      (reference "#FLG102")
+      (unit 1)
+      (value "PWR_FLAG")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/d9d89656-fbf9-5f7e-b7aa-0a4a7111eef9"
+      (reference "#FLG103")
+      (unit 1)
+      (value "PWR_FLAG")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/435c69c6-edb7-5fe4-af7c-01e7a03266ae"
+      (reference "#FLG104")
+      (unit 1)
+      (value "PWR_FLAG")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/4accaa20-f703-571b-90f9-5d192a220986"
+      (reference "#FLG105")
+      (unit 1)
+      (value "PWR_FLAG")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/7d0ef211-2a6a-5352-939b-2339f5f71f22"
+      (reference "#FLG106")
+      (unit 1)
+      (value "PWR_FLAG")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/8c60cf8f-c6b0-58b0-ab95-59f9b9192e68"
+      (reference "#PWRFR001")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/ee8e77c1-9228-5861-9bf4-6a4d1338426e"
+      (reference "#PWRFR002")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/dd37b675-149b-56d2-95cd-b61ee6862509"
+      (reference "#PWRFR003")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/b16d2ac3-da71-5d4d-b924-a8cb1cd2c5ed"
+      (reference "#PWRFR004")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/3934bdbe-20d3-5346-9c9e-3d44a9836276"
+      (reference "#PWRFR005")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/4cdae799-0795-5217-8dc9-3d9894a7a125"
+      (reference "#PWRFR006")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/00ad2bc7-cd37-5a87-a6af-a77c43a49dd4"
+      (reference "#PWRFR007")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/1f17fca8-b7a4-5ca9-8181-335a43a5cde7"
+      (reference "#PWRFR008")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/f3a67216-c0b0-5c33-a347-5c7ed2e4fe37"
+      (reference "#PWRFR009")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/f891d4ea-764f-5c3a-a884-770b11356d50"
+      (reference "#PWRMC001")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/94f1d328-f266-508e-b539-22a9b87d57c2"
+      (reference "#PWRMC002")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/465c5951-adc6-5514-ae6b-0edb1d8f20f3"
+      (reference "#PWRMC003")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/190e5111-ec8c-5f3b-a13a-0feacda3f9d0"
+      (reference "#PWRMC004")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/05bd00a9-7479-529a-9900-b030f50c447c"
+      (reference "#PWRMC005")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/437bf23b-47d0-5ffd-9e38-175223eb5305"
+      (reference "#PWRMC006")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/6cd2c69c-8b27-5903-9d45-3a988470b81e"
+      (reference "#PWRMC007")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/7641069e-f676-5bf8-9368-e1bf9377d566"
+      (reference "#PWRMC008")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/8215156d-8026-5c80-96c3-1f7a5aed2488"
+      (reference "#PWRMC009")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/4a592c7e-dd91-56d4-892d-cd9c05d230f4"
+      (reference "#PWRMC010")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/82b6edbc-0a3f-5641-ab02-8c3d852ba080"
+      (reference "#PWRMC011")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/f32aa43f-dfff-5205-9406-4f9ea19950a4"
+      (reference "#PWRMC012")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/95a12e43-f357-5b50-8606-13328ba57143"
+      (reference "#PWRMC013")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/b8856aff-dbef-50cd-8afa-aaf0166b7364"
+      (reference "#PWRMC014")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/26688df2-84b7-53f4-a8aa-55e3b6a5692b"
+      (reference "#PWRMC015")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/586a3b5c-8401-527e-9973-916f2a1e6e18"
+      (reference "#PWRMC016")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/a7fd6b67-d79f-5a1b-8356-fa265f4441d1"
+      (reference "#PWRMC017")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/4384149f-3709-564f-9eff-3ab9b1899032"
+      (reference "#PWRMC018")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/701e2498-292d-5387-bbe2-07c7562142e3"
+      (reference "#PWRMC019")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/229e6ba6-6587-5ae2-9295-5b376dbc5a72"
+      (reference "#PWRMC020")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/1c669503-b959-5eec-8dfd-6f132674da2d"
+      (reference "#PWRMC021")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/b244f211-79a7-59d9-8f49-c72add861cfe"
+      (reference "#PWRMC022")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/eb79c7ec-02b5-525c-93e7-a7cd870ca60e"
+      (reference "#PWRMC023")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/b43db255-0055-531b-8b8b-634524a79646"
+      (reference "#PWRMC024")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/3a80bd49-9f5d-5eeb-a4a5-c81214bc21f6"
+      (reference "#PWRMC025")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/789cbcfe-c783-53e4-86b4-5723505e7678"
+      (reference "#PWRMC026")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/97485dca-e2c4-5877-bfd0-fafaf24a0941"
+      (reference "#PWRMC027")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/e593456c-12a3-5f69-af80-49427a352e7e"
+      (reference "#PWRMC028")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/67d70d8d-bbfb-50d1-99f7-761bb2338eb3"
+      (reference "#PWRMC029")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/82c4ff0f-7967-5d08-9f5a-dc7a1fe1351d"
+      (reference "#PWRMC030")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/9e4b7688-0af7-5412-a83f-37719e50d6a8"
+      (reference "#PWRMC031")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/22948b91-4156-5cff-b667-d7b0c77a9e76"
+      (reference "#PWRMC032")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/2b844b32-4bc8-564b-8a5d-bbbe5e00fad0"
+      (reference "#PWRMC033")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/9f70961c-c0c1-5e0b-a578-15e349324d3b"
+      (reference "#PWRMC034")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/02380ca5-2da3-5c7e-bcfc-01cfcf375d66"
+      (reference "#PWRMC035")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/1cdf0160-11c9-57bf-991c-86b638c8aa32"
+      (reference "#PWRMC036")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/318ab0be-020b-5463-9091-946e0a330b91"
+      (reference "#PWRMC037")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/c4efa8ad-fe0e-51e5-93c8-e99b9bc731e3"
+      (reference "#PWRPO001")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/22ff17e3-743b-5454-bf8e-8d6e5f93a49c"
+      (reference "#PWRPO002")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/53193b74-7dda-5b3e-aca9-93a02f60a28d"
+      (reference "#PWRPO003")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/56dfb8fd-7ec0-5705-b264-c3ead9a55c39"
+      (reference "#PWRPO004")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/a7da6b4c-87e0-5e8e-9f02-f7ed64e8c812"
+      (reference "#PWRPO005")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/2bc7650e-ffde-5791-9b87-db9a16130898"
+      (reference "#PWRPO006")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/bcf153b0-2d69-5d9c-bc2e-0d47f983597d"
+      (reference "#PWRPO007")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/f58cb1d7-b8bf-5240-87b5-f122cbacf6ff"
+      (reference "#PWRPO008")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/4e15332c-d4c8-5df0-af25-3483a5abc56d"
+      (reference "#PWRPO009")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/790ea630-aadf-5e81-a209-f697a03b15d4"
+      (reference "#PWRPO010")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/3b514854-b178-58f9-9b5d-2f36614c37f2"
+      (reference "#PWRPO011")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/d160e535-7ad3-5524-b884-e18c10f5480c"
+      (reference "#PWRPO012")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/7fa0ed9f-d02b-5ef6-8279-8d2e2da7b626"
+      (reference "#PWRPO013")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/3e3ca3d0-4695-5d51-97ad-a3df5d06cd01"
+      (reference "#PWRPO014")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/c9120df7-8c8c-5eee-9ab5-c86d7abd49df"
+      (reference "#PWRPO015")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/8d629706-e331-52a8-ba10-dd8befb3292e"
+      (reference "#PWRPO016")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/af5541e8-f8f9-5cc8-8a6b-b959e6ef9e2b"
+      (reference "#PWRPO017")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/6bf9e28a-fcf2-5be1-afdc-a85d9e8a9895"
+      (reference "#PWRPO018")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/b6ab1551-31e9-5a57-afda-f94055bbbad9"
+      (reference "#PWRPO019")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/9ad29dec-de42-5cd0-842e-88d9c29f8eff"
+      (reference "#PWRPO020")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/c8b62820-33bf-53a9-ba6c-b4a3ea12b96c"
+      (reference "#PWRPO021")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/723f7ed2-fd02-5e40-b28c-3ba39d78dca1"
+      (reference "#PWRPO022")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/b006b81d-d9c4-5b9b-b135-2a74dad30640"
+      (reference "#PWRPO023")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/0753170b-1c53-5eee-bd95-ee878f56e478"
+      (reference "#PWRPO024")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/0331f639-50f8-51fd-9ae9-99bd2ea04c6b"
+      (reference "#PWRPO025")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/7747a94d-3619-5c9f-8cea-fe20983311e9"
+      (reference "#PWRPO026")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/16d3d268-f265-5b6c-a5d0-72db11493253"
+      (reference "#PWRPO027")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/72b85f10-53c6-5671-83a4-0dedd28fa248"
+      (reference "#PWRPO028")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/dafc9de9-c399-55c6-be42-a69fcb6a08ef"
+      (reference "#PWRPO029")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/4b0a584a-fde9-530d-898e-2505de68c795"
+      (reference "#PWRPO030")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/05804028-8f2f-5165-bcc5-75d3bf5586f9"
+      (reference "#PWRPO031")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/11630e6b-a668-58bd-bf0a-2bb89a6d7490"
+      (reference "#PWRPO032")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/28669950-9c2e-51e7-a618-cfb3b89bc88c"
+      (reference "#PWRPO033")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/a9ea2db2-05d3-5386-a12f-d6f1a63c9abb"
+      (reference "#PWRPO034")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/034d6a7a-11b2-5d58-9299-d09fa6a0c041"
+      (reference "#PWRPO035")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/eed9a32c-1d82-553d-829d-7138bb736d9e"
+      (reference "#PWRPO036")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/5891deef-ab73-51f2-ae40-6acd1c2644e3"
+      (reference "#PWRPO037")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/60f02dde-56b7-5cbe-92e8-c3248bbeafb8"
+      (reference "#PWRPO038")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/74851e09-62cf-53a1-af3f-e54dbd5d3e25"
+      (reference "#PWRPO039")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/f741e98b-f73d-5136-9a17-cc4d0c3c0644"
+      (reference "#PWRPO040")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/37c72311-3de4-5559-bc93-31138ebbbe90"
+      (reference "#PWRPO041")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/bd84ecb7-94b8-5a7b-b00f-f84598c59178"
+      (reference "#PWRPO042")
+      (unit 1)
+      (value "+3V3_LNA")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/273d6a25-0170-59fa-a56e-11689f9374df"
+      (reference "#PWRPO043")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/0686639a-89c0-577f-92f6-69b758420132"
+      (reference "#PWRPO044")
+      (unit 1)
+      (value "+3V3_LNA")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/475e53c9-0a39-5de5-8ed7-5d794b911b42"
+      (reference "#PWRPO045")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/1e7fa7d8-67dd-5da2-9378-47272e49bc28"
+      (reference "#PWRPO046")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/46c81d9d-0b51-5605-8669-cf9e05c36d1b"
+      (reference "#PWRPO047")
+      (unit 1)
+      (value "+5V")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/4dc94c15-b293-5c59-a303-e01be5ac3390"
+      (reference "#PWRPO048")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/040f04f0-ae7e-52d7-aff7-f3eb8d10ea5d"
+      (reference "#PWRPO049")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/8306cc44-e85a-58c0-8781-0beba5116847"
+      (reference "#PWRPO050")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/91e2823b-11cc-5383-8528-4e16cfafd8ef"
+      (reference "#PWRPO051")
+      (unit 1)
+      (value "+3V3_LNA")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/24339ddf-228e-5ea5-9994-42626d8bd748"
+      (reference "#PWRRA001")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/92ac3a9a-1642-5508-958a-11acb3a2eb69"
+      (reference "#PWRRA002")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/3eb0b061-254c-59c8-82f8-bbbfd7dde7d9"
+      (reference "#PWRRA003")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/2db1d9a8-1cf6-5c20-acd6-680dd87dd922"
+      (reference "#PWRRA004")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/7fa0304f-3622-5726-802d-1fe2492cf119"
+      (reference "#PWRRA005")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/50554752-ed62-55bf-8b36-fb7d37daa40d"
+      (reference "#PWRRA006")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/4fa2e8fa-ab86-56a1-9581-2d2c08558349"
+      (reference "#PWRRA007")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/0fd89726-c652-581f-a253-123dfbb164b0"
+      (reference "#PWRRA008")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/55d70d9a-d7f9-54f5-ad03-80f68270bd8e"
+      (reference "#PWRRA009")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/7ccd5729-b506-5294-ac4b-ee7922834b7e"
+      (reference "#PWRRA010")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/b8fa9d4b-3fb1-5ab5-9e6a-787bf792c6fd"
+      (reference "#PWRRA011")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/82d229a6-8498-5bf8-b592-868efcd4a98a"
+      (reference "#PWRRA012")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/564b40ac-98af-50cd-8976-87049eab0e6c"
+      (reference "#PWRRA013")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/122b7d16-9e36-5e17-9ff9-f4a2532d48e6"
+      (reference "#PWRRA014")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/40fcfb9e-da93-51b1-9482-eff12ebffd0f"
+      (reference "#PWRRA015")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/98cb326a-e74f-5271-9295-7b482b937f4a"
+      (reference "#PWRRA016")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/a183c2b5-c104-5e1a-b8ab-9f4ce0b2518a"
+      (reference "#PWRRA017")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/3657b983-9f41-5f19-a419-fc17a131e9fa"
+      (reference "#PWRRA018")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/18ddc36b-b50b-5c76-a653-1aa9e0036007"
+      (reference "#PWRRA019")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/59add1cb-ad05-5bd0-921b-7135d249569a"
+      (reference "#PWRRA020")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/a7187d23-53a7-590c-ab36-1cf42b717465"
+      (reference "#PWRRA021")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/16dc78e4-1184-5f81-b9a6-03bf045c1fa3"
+      (reference "#PWRRA022")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/16dad1e7-0d13-5998-8ebf-42c5d21c06d5"
+      (reference "#PWRRA023")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/36c748b0-d0af-5cb1-b1fa-e706ba34cf7c"
+      (reference "#PWRRA024")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/f7277a6b-f7b1-59be-b29d-b8ea8c9bc373"
+      (reference "#PWRRA025")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/e07a1363-b816-57e3-aff2-85cb058506ef"
+      (reference "#PWRRA026")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/996c05b0-4023-5709-b785-3949e81f8587"
+      (reference "#PWRRA027")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/9b65e2ef-5172-5210-8adc-202f08b6207a"
+      (reference "#PWRRA028")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/db0d9077-21e9-50f6-b92c-4c41d2f5ab18"
+      (reference "#PWRRA029")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/c9c81535-c31c-550b-9445-45344ff71135"
+      (reference "#PWRRA030")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/066917e8-0c37-563f-bcf7-491edb2be191"
+      (reference "#PWRRA031")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/bb463585-e80d-5c97-bebe-923dd6a8ff4e"
+      (reference "#PWRRA032")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/164f179c-a0f6-5c15-b82f-39b035ae4f97"
+      (reference "#PWRRA033")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/1e29b08d-31f4-5187-8fe4-631ecc23cfd7"
+      (reference "#PWRRA034")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/6f112bcb-4296-5a47-8a13-ae57007239f0"
+      (reference "#PWRRA035")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/331e4f4e-b135-5311-a721-95eb236775c0"
+      (reference "#PWRRA036")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/3766ab52-44a9-51d9-89c0-b3222d747f56"
+      (reference "#PWRRA037")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/7de5f3b1-a3cd-57b7-a100-bc06e2a25e43"
+      (reference "#PWRRA038")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/a64bc45a-5da9-5c77-afd8-c619149e7453"
+      (reference "#PWRRA039")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/152af8fa-0dda-5ad8-ad5d-966a66103c22"
+      (reference "#PWRRA040")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/139f4d76-1741-5445-bf77-60a4d2f71026"
+      (reference "#PWRRA041")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/1fba74ac-7737-57cc-969c-034103aff229"
+      (reference "#PWRRA042")
+      (unit 1)
+      (value "+3V3_RF")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/14e0285f-f895-57ac-9a38-d3851f666138"
+      (reference "#PWRRA043")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/f92562ac-8587-54c1-9141-89245bbf5185"
+      (reference "#PWRRA044")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/4d7a083d-c82e-5408-bf66-0631b449e51e"
+      (reference "#PWRRA045")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/6d57b7bc-eaf5-5a7a-88d1-e8c556608abb"
+      (reference "#PWRRX001")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/f02fb028-33b8-57ad-a02b-9a17b015f2fa"
+      (reference "#PWRRX002")
+      (unit 1)
+      (value "+3V3_LNA")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/aeb94beb-fd25-53ff-942b-21be0a503860"
+      (reference "#PWRRX003")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/27ba1393-26bd-57eb-abce-768cca2e54d2"
+      (reference "#PWRRX004")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/21278383-32d6-5b97-a2b7-bb0e9f65d8b8"
+      (reference "#PWRRX005")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/d23df603-21d5-5618-aed7-e2985abe23f3"
+      (reference "#PWRRX006")
+      (unit 1)
+      (value "+3V3_LNA")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/81209139-a537-5f87-9c8d-347d8faae0ee"
+      (reference "#PWRRX007")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/ab2c9e59-86ca-5126-b88a-17501d6ab1b8"
+      (reference "#PWRRX008")
+      (unit 1)
+      (value "+3V3_LNA")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/c7ff719b-cc7e-5372-894d-26e123e611eb"
+      (reference "#PWRRX009")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/fc496b9f-ba37-5f9a-98bc-b4541e56126f"
+      (reference "#PWRRX010")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/82e4c91e-cbc5-5ae0-8833-41895f3bb9a4"
+      (reference "#PWRRX011")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/74320a89-b580-5c72-a261-c5dd6db1b6dc"
+      (reference "#PWRTX001")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/91906aa8-fb75-5dcc-a0d4-d7fa8e2f51c6"
+      (reference "#PWRTX002")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/74463c47-6166-5233-9ffb-94dd27f95ac1"
+      (reference "#PWRTX003")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/32c04860-d453-5cd5-9d1b-851485b0e582"
+      (reference "#PWRTX004")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/68c84e37-f796-52a5-b201-60a144b6dfda"
+      (reference "#PWRTX005")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/4b87896f-cbac-5f84-ad22-6379f1e34bf2"
+      (reference "#PWRTX006")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/04be183d-f5d1-541d-8ed7-82e3cec41c9d"
+      (reference "#PWRTX007")
+      (unit 1)
+      (value "+5V_DRV")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/a3bd0c01-c763-5239-9667-ac825093f727"
+      (reference "#PWRTX008")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/7733182c-9dce-5c81-b9c9-3ccc7f481129"
+      (reference "#PWRTX009")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/e6dbff10-5d6a-5af8-8029-204208c1ec9a"
+      (reference "#PWRTX010")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/313b1a56-64d3-5e4c-9604-ce9f28a2cc06"
+      (reference "#PWRTX011")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/11d651af-85fe-5008-a2a4-0ee5fe9d213e"
+      (reference "#PWRTX012")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/3568411d-03d7-5bae-ba9a-144668ae0cfb"
+      (reference "#PWRTX013")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/95425b09-deef-5baa-85a3-56e5a916c9f0"
+      (reference "#PWRTX014")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/80a032f8-8fdc-544f-841b-420553a6231a"
+      (reference "#PWRTX015")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/a4a9911a-bd60-5486-a334-c531dd25b6dc"
+      (reference "#PWRTX016")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/bba9eba7-e587-5bb1-89f0-a88a7867abc5"
+      (reference "#PWRTX017")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/2b50be14-a392-5aeb-bf6a-63ce87a303a6"
+      (reference "#PWRTX018")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/2712c34e-a578-5a30-a327-c75f81d9d30a"
+      (reference "#PWRTX019")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/9ad279ae-de37-58fd-bbe0-4c8a71745ede"
+      (reference "#PWRTX020")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/d7a54ff2-6910-5835-a17a-0c8be20317d2"
+      (reference "#PWRTX021")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/ca26f818-6397-58d0-a224-fd7a5e616fa2"
+      (reference "#PWRTX022")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/d2f0c99b-fd49-5827-bf51-e5cb665c3eca"
+      (reference "#PWRTX023")
+      (unit 1)
+      (value "+7V5")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/5c77fb09-aa8e-5235-b8a4-3859cfbad648"
+      (reference "#PWRTX024")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/432407af-41d1-5af8-b25d-6670c493efa8"
+      (reference "#PWRTX025")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/a97a9a5f-bea7-5086-928d-d4e44db63594"
+      (reference "#PWRTX026")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/508dd2bb-76c1-51c8-a756-e69ada2c8bc7"
+      (reference "#PWRTX027")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/c0f2072d-16d7-5c37-8724-096ea85ddc8f"
+      (reference "#PWRTX028")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/768449f1-484d-5183-ac2b-04b6d5156dad"
+      (reference "#PWRTX029")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/46909113-4420-5300-9d3d-957d25d91e8e"
+      (reference "#PWRTX030")
+      (unit 1)
+      (value "+3V3")
+      (footprint ""))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/27cc796f-0c1d-5da2-a304-59eb19f948fe"
+      (reference "#PWRTX031")
+      (unit 1)
+      (value "GND")
+      (footprint ""))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/6886d0b4-1585-50d7-9376-911bb828cde0"
+      (reference "C101")
+      (unit 1)
+      (value "10uF")
+      (footprint "Capacitor_SMD:C_0805_2012Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/048be84a-08af-5e68-ad83-d762bab36b5a"
+      (reference "C102")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/3f2fc325-de43-5644-bec7-e2d6468d8540"
+      (reference "C103")
+      (unit 1)
+      (value "10uF")
+      (footprint "Capacitor_SMD:C_0805_2012Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/e850203d-376b-5272-8688-bd5047902223"
+      (reference "C104")
+      (unit 1)
+      (value "1uF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/47621379-7bb9-5b5c-9a3f-ac18f775bc2c"
+      (reference "C105")
+      (unit 1)
+      (value "10uF")
+      (footprint "Capacitor_SMD:C_0805_2012Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/fbda4a9e-af6d-5157-b634-a6ade1e13a5f"
+      (reference "C106")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/2b7c8e40-f717-5b92-85bd-d6e3af922c9e"
+      (reference "C107")
+      (unit 1)
+      (value "22uF")
+      (footprint "Capacitor_SMD:C_1206_3216Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/dec91574-3852-5b11-97f7-201d0e228304"
+      (reference "C108")
+      (unit 1)
+      (value "22uF 16V")
+      (footprint "Capacitor_SMD:C_1206_3216Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/d897b5bf-b775-5ec6-a540-d3c828beeafd"
+      (reference "C109")
+      (unit 1)
+      (value "22uF 16V")
+      (footprint "Capacitor_SMD:C_1206_3216Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/66f64c2a-7b7e-5af4-9a15-c5f07d56f10e"
+      (reference "C110")
+      (unit 1)
+      (value "10uF")
+      (footprint "Capacitor_SMD:C_0805_2012Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/7c62c511-37d1-5adc-b9a1-40f92fb9c770"
+      (reference "C111")
+      (unit 1)
+      (value "1uF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/3e31a0f2-2085-5996-984f-06345e34bc5b"
+      (reference "C201")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/bd298118-be70-5928-98e8-886c901b251b"
+      (reference "C202")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/d1d8f286-a37d-5f57-ba8d-002d9729f6e4"
+      (reference "C203")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/37d7987c-6df2-5cf6-a09f-274f55e59180"
+      (reference "C204")
+      (unit 1)
+      (value "10uF")
+      (footprint "Capacitor_SMD:C_0805_2012Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/a7ec49e7-8863-5e11-af11-592f340d56b7"
+      (reference "C205")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/2a10514b-8a0e-55ca-8e43-1ff90e295a6c"
+      (reference "C206")
+      (unit 1)
+      (value "1uF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/5b446c19-8079-50ff-b40c-8f897da38109"
+      (reference "C207")
+      (unit 1)
+      (value "1nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/659f45a0-2995-523d-92d2-9f13b699c53e"
+      (reference "C208")
+      (unit 1)
+      (value "12pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/6165cd52-5c58-5b2e-939d-d41c3083cc06"
+      (reference "C209")
+      (unit 1)
+      (value "12pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/a532c24a-72d1-5581-b2c1-8c08a2787af4"
+      (reference "C210")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/0ee91f67-835f-520b-8a7b-445b9cacc231"
+      (reference "C301")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/f9a53b86-336b-586c-8f5e-da3c13dfdd8d"
+      (reference "C302")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/08e67c8d-15ee-57cf-b4b8-af8a1b14ebda"
+      (reference "C303")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/0f529964-beea-5668-8157-747aec91333a"
+      (reference "C304")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/bf4209d1-4e41-5d05-b601-d50e2071383a"
+      (reference "C305")
+      (unit 1)
+      (value "22nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/554465ed-6bfe-5a11-930f-f51bb0a071f3"
+      (reference "C306")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/3c552b29-6c8a-5f12-8d9b-6b0118766568"
+      (reference "C307")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/47836aa7-d6ff-5351-af75-1e3f7b5ba2cd"
+      (reference "C308")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/92325e3c-62d0-5133-89cb-437f88c10423"
+      (reference "C309")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/84fe8285-6f59-5f66-b58b-85913a7c3fc3"
+      (reference "C310")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/7baf37d7-8d8c-5c76-bc2f-068c9a19066f"
+      (reference "C311")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/67de72da-078b-5a4a-ada1-b517140a4e18"
+      (reference "C312")
+      (unit 1)
+      (value "10uF")
+      (footprint "Capacitor_SMD:C_0805_2012Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/a8b3764b-b182-51e1-ae8d-d66958a17e44"
+      (reference "C313")
+      (unit 1)
+      (value "390pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/2474964e-2f15-5dc7-810e-6ed54fe023d0"
+      (reference "C314")
+      (unit 1)
+      (value "15nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/17fdb456-54f7-5037-bfee-3ec495a347cb"
+      (reference "C315")
+      (unit 1)
+      (value "560pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/167af203-d394-5729-b719-267b7f091792"
+      (reference "C316")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/e6a5f08b-13e5-5de2-80e0-c312668f8f89"
+      (reference "C317")
+      (unit 1)
+      (value "22pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/87d32bde-e82e-5b5b-9398-1d3c301a86fb"
+      (reference "C318")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/f6953b12-acbd-5c94-b8be-a7048546bafe"
+      (reference "C319")
+      (unit 1)
+      (value "3.3pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/e511c373-ee89-5310-bca8-41ceccfae6d7"
+      (reference "C320")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/a12233e6-dff6-5318-8c6f-5c73688e4041"
+      (reference "C321")
+      (unit 1)
+      (value "3.0pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/edd2126c-9736-5ab6-aed7-6b3a6adf817d"
+      (reference "C322")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/6d91cf85-6422-56c5-bf24-b2400df20bce"
+      (reference "C401")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/c35cac65-d615-5b2a-95b7-6d7794eea5f3"
+      (reference "C402")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/516b744c-0843-50cf-a61c-9a1f26867287"
+      (reference "C403")
+      (unit 1)
+      (value "1uF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/7492158f-8606-55df-959a-777282c9ba26"
+      (reference "C404")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/f911e218-f896-5cf2-8040-4aa158e8f171"
+      (reference "C405")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/58b75015-72bb-5790-9e1b-38ae9f45152b"
+      (reference "C406")
+      (unit 1)
+      (value "22pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/77e150ec-4c5b-5856-8727-08e40c92750e"
+      (reference "C407")
+      (unit 1)
+      (value "47pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/7c74ea48-6f62-513a-bff4-6e80e41ed661"
+      (reference "C408")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/e4b5dca9-ddee-5eae-b925-9a7ac369717b"
+      (reference "C409")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/5d305d2e-f20b-5e53-b51b-fa608825d0cb"
+      (reference "C410")
+      (unit 1)
+      (value "10pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/94231232-c247-5953-ba3a-ecfa2c6d0b24"
+      (reference "C411")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/78ce8e37-11b1-578e-ad14-eb8b6e868184"
+      (reference "C412")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/ebeb328c-545a-557a-9b0b-42fd6824b1c3"
+      (reference "C413")
+      (unit 1)
+      (value "10uF 16V")
+      (footprint "Capacitor_SMD:C_1206_3216Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/08c7966c-8a66-5790-aae0-cc2f6e3b0a21"
+      (reference "C414")
+      (unit 1)
+      (value "16pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/38b5e4ce-12b9-5200-9341-9147eaeb0310"
+      (reference "C415")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/b8c7e131-92d6-590a-a7a5-160a32ae828c"
+      (reference "C416")
+      (unit 1)
+      (value "7.5pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/b3f52414-f7c2-5902-b8bd-11202bbbd796"
+      (reference "C417")
+      (unit 1)
+      (value "12pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/415b051f-e9c3-57a5-a731-4f5b0a5ccbb9"
+      (reference "C418")
+      (unit 1)
+      (value "7.5pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/880d0c54-7370-5b2d-86db-24c04f0a887c"
+      (reference "C419")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/edcea077-1fdf-51e3-af4d-ee52556f9ed1"
+      (reference "C501")
+      (unit 1)
+      (value "1nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/f302232e-81b8-5bde-be42-a963d1d8ea8a"
+      (reference "C502")
+      (unit 1)
+      (value "3.0pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/56e5c17d-57e4-51f9-8a1e-51ed4a1bede9"
+      (reference "C503")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/5704b215-29b4-5c3e-af84-49a17b57618e"
+      (reference "C504")
+      (unit 1)
+      (value "1nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/d3a7a133-27f6-5bd0-b268-8ca374c215b7"
+      (reference "C505")
+      (unit 1)
+      (value "100nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/c35506d6-90ac-5f3e-ad9c-68e433db88f4"
+      (reference "C506")
+      (unit 1)
+      (value "1nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/6e35de52-80f0-547f-8741-105699ecc35d"
+      (reference "C507")
+      (unit 1)
+      (value "7.5pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/a28eb19f-deaa-5726-9972-6d4b0d2378ff"
+      (reference "C601")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/6d1fcba6-4a52-5d75-9aed-675484e87646"
+      (reference "C602")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/2cc82a4b-3401-518d-b3ca-63b654447738"
+      (reference "C603")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/93d34aa0-a8de-51a4-bd9a-325c4420b9c3"
+      (reference "C604")
+      (unit 1)
+      (value "100pF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/c6ea4693-8f50-5412-945c-50ee1b21bae9"
+      (reference "C605")
+      (unit 1)
+      (value "10nF")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/9d83ee14-decf-508d-814b-a6c33b271ba6"
+      (reference "C606")
+      (unit 1)
+      (value "DNP (ADS)")
+      (footprint "Capacitor_SMD:C_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/3a6ae96f-f0bf-538b-ab7d-b5f49653dc66"
+      (reference "D101")
+      (unit 1)
+      (value "SS34")
+      (footprint "Diode_SMD:D_SMA"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/65f00d0b-9a8f-5d39-87bc-f6f51693dc86"
+      (reference "D201")
+      (unit 1)
+      (value "GREEN")
+      (footprint "LED_SMD:LED_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/be6180a4-ed34-51e1-ba4c-6b9cd42bfb42"
+      (reference "J101")
+      (unit 1)
+      (value "PWR_BUS")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/99851be7-2d4f-5660-a079-97cc9f555932"
+      (reference "J201")
+      (unit 1)
+      (value "SBW_DEBUG")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/9543023a-151f-54c4-9769-3e784ec9b726"
+      (reference "J202")
+      (unit 1)
+      (value "OBC_UART")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/d01c7275-ddf5-501c-8733-95b34fba6beb"
+      (reference "J601")
+      (unit 1)
+      (value "SMA")
+      (footprint "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/00e3d814-2467-5604-8d92-9e45603ffd7b"
+      (reference "L101")
+      (unit 1)
+      (value "10uH")
+      (footprint "Inductor_SMD:L_Bourns_SRN6045TA"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/7c3ea62f-7dab-55fd-865f-4f8f804d0a15"
+      (reference "L301")
+      (unit 1)
+      (value "82nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/efb04c2d-0ecd-5caa-86cd-d23307b14645"
+      (reference "L302")
+      (unit 1)
+      (value "24nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/943adced-ac5b-55de-93de-a69f48e497ed"
+      (reference "L303")
+      (unit 1)
+      (value "27nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/5ce60d75-db66-5ce9-a702-b0e18c33278e"
+      (reference "L401")
+      (unit 1)
+      (value "220nH")
+      (footprint "Inductor_SMD:L_0805_2012Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/eb4cd856-4d5d-5c13-adf8-990d7d78d598"
+      (reference "L402")
+      (unit 1)
+      (value "7.5nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/aef70151-a8ef-5672-8450-c1046c230731"
+      (reference "L403")
+      (unit 1)
+      (value "220nH")
+      (footprint "Inductor_SMD:L_0805_2012Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/8b4eda5e-dacf-55d9-a7bc-260b5e751782"
+      (reference "L404")
+      (unit 1)
+      (value "220nH")
+      (footprint "Inductor_SMD:L_0805_2012Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/f976c77e-5582-55ab-b841-8abfaa3dfe1f"
+      (reference "L405")
+      (unit 1)
+      (value "8.2nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/101f50d0-dd79-5571-bc09-594e34019c29"
+      (reference "L406")
+      (unit 1)
+      (value "22nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/475f14d6-80e3-5ae0-a4b1-0db9a1b8109c"
+      (reference "L407")
+      (unit 1)
+      (value "22nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/07cbf599-d5bd-50e1-8e2a-a32b8eece76c"
+      (reference "L501")
+      (unit 1)
+      (value "16nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/e6005d19-45f6-5303-b2db-2e431e568f3c"
+      (reference "L502")
+      (unit 1)
+      (value "330nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/c7d22887-c537-583d-a083-933f532ffdb9"
+      (reference "L503")
+      (unit 1)
+      (value "330nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/03622677-e534-5825-bbac-36ccb254615d"
+      (reference "L504")
+      (unit 1)
+      (value "22nH")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/bddc62ef-1d6c-5fde-ab6e-55d6f85dc508"
+      (reference "L601")
+      (unit 1)
+      (value "0R (ADS)")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/e7cf626f-7454-524e-a5a9-1ba4f06b2a29"
+      (reference "L602")
+      (unit 1)
+      (value "0R (ADS)")
+      (footprint "Inductor_SMD:L_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/06db8d05-4747-5696-a119-a5078f8f02db"
+      (reference "Q101")
+      (unit 1)
+      (value "AO3401A")
+      (footprint "Package_TO_SOT_SMD:SOT-23"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/b0a2eaa2-ff8c-59c9-b6cb-eacbe461ec2e"
+      (reference "Q102")
+      (unit 1)
+      (value "2N7002")
+      (footprint "Package_TO_SOT_SMD:SOT-23"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/83071b11-b095-570c-8e89-c8100936286d"
+      (reference "Q103")
+      (unit 1)
+      (value "AO3401A")
+      (footprint "Package_TO_SOT_SMD:SOT-23"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/ef3bc9c8-8e79-5c91-9045-72c03ec337d2"
+      (reference "Q401")
+      (unit 1)
+      (value "AFT05MS004N")
+      (footprint "Package_TO_SOT_SMD:SOT-89-3"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/eeb36ee9-2748-558e-a7e1-a49b21ed0393"
+      (reference "Q501")
+      (unit 1)
+      (value "NE85634")
+      (footprint "Package_TO_SOT_SMD:SOT-89-3"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/1ead29e7-2c56-5ee1-a003-c922368b1151"
+      (reference "R101")
+      (unit 1)
+      (value "115k 1%")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/d1f32d73-fe12-522b-ae76-9ee55a02984a"
+      (reference "R102")
+      (unit 1)
+      (value "10k 1%")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/8a7c4b5a-ac12-51fc-aaf3-1002b806c381"
+      (reference "R103")
+      (unit 1)
+      (value "100k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/68611c4a-363f-5c5d-8c75-ec4c4c2a29ee"
+      (reference "R104")
+      (unit 1)
+      (value "100k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/5755e592-b2ed-5546-97a9-631f783d8a87"
+      (reference "R105")
+      (unit 1)
+      (value "100k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/91843ef8-3ca3-57e2-8a80-4fccb5bc870f"
+      (reference "R106")
+      (unit 1)
+      (value "100k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/8f59060d-550a-5295-8e7a-16208bf336d7"
+      (reference "R201")
+      (unit 1)
+      (value "47k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/1d6637ab-2cbe-570c-85be-82d8cc239fd7"
+      (reference "R202")
+      (unit 1)
+      (value "330")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/79f40a7f-ce6b-5dd2-85e3-58bd6173d65d"
+      (reference "R203")
+      (unit 1)
+      (value "10k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/217cb73f-000a-53e3-9a1b-a2788b0e3f29"
+      (reference "R204")
+      (unit 1)
+      (value "10k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/aa8fcf85-7daa-5581-9c7f-374e548c6473"
+      (reference "R205")
+      (unit 1)
+      (value "10k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/bba1fa93-a5bd-55f4-89ce-94d45303df88"
+      (reference "R301")
+      (unit 1)
+      (value "3.6k 5%")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/9df1fc95-237d-5333-8e71-2287c84e27b5"
+      (reference "R302")
+      (unit 1)
+      (value "1.1k 5%")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/bbce0a98-6da3-595d-b4ed-b6be0ad5d3a0"
+      (reference "R303")
+      (unit 1)
+      (value "3.9")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/bb024b7a-6e2a-5c82-b3fe-4615b97515a8"
+      (reference "R304")
+      (unit 1)
+      (value "1k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/9dbaf632-825c-5c54-961e-6d2b19b0192d"
+      (reference "R305")
+      (unit 1)
+      (value "1.2k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/0656e3ee-6d6e-5760-84e7-052355cc57a9"
+      (reference "R401")
+      (unit 1)
+      (value "300")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/214b128e-6346-5745-afaa-8f1fe245e6b0"
+      (reference "R402")
+      (unit 1)
+      (value "18")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/b058da5a-8ac9-5e84-9c16-4edf8c7fdd20"
+      (reference "R403")
+      (unit 1)
+      (value "300")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/8ffebd5e-265d-54dc-9a58-0e42ca9d2219"
+      (reference "R404")
+      (unit 1)
+      (value "15")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/3a7c243f-e805-5b8b-9189-c38ce16db3c0"
+      (reference "R405")
+      (unit 1)
+      (value "470")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/1cd43114-f3f7-59e0-bbeb-62b4beee3539"
+      (reference "R406")
+      (unit 1)
+      (value "10k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/1cb8fe89-9976-555e-bfb5-8e6a23b0bf9a"
+      (reference "R501")
+      (unit 1)
+      (value "30")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/6875f891-9312-5528-878e-f846266bfcde"
+      (reference "R502")
+      (unit 1)
+      (value "3.6k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/5276d3cc-fa73-5bc5-af57-944b5b827432"
+      (reference "R503")
+      (unit 1)
+      (value "2.4k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/2e79f7b5-46a9-59a5-bc66-975a0361dc6c"
+      (reference "R504")
+      (unit 1)
+      (value "100")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/a4d739aa-29c7-5f24-9e89-c832b437bc0e"
+      (reference "R505")
+      (unit 1)
+      (value "160")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/1b68727e-cc17-51a3-8c96-2f1d5f4563f7/f66211f7-4604-5fb7-971e-2f8f049f0457"
+      (reference "R506")
+      (unit 1)
+      (value "300")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/75946f73-d2f9-5b36-b712-0ac02728d154"
+      (reference "R601")
+      (unit 1)
+      (value "100k")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/aee4cec7-6ce7-50fc-9dc1-4ff6e725e8c7"
+      (reference "RT401")
+      (unit 1)
+      (value "10k NTC")
+      (footprint "Resistor_SMD:R_0603_1608Metric"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/72bd156b-8fb4-5f0e-9320-935659ad9356"
+      (reference "RV401")
+      (unit 1)
+      (value "10k")
+      (footprint "Potentiometer_SMD:Potentiometer_Bourns_3314J_Vertical"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/1c30dddb-62d7-5fb9-b4eb-38309ee64324"
+      (reference "U101")
+      (unit 1)
+      (value "AP2112K-3.3")
+      (footprint "Package_TO_SOT_SMD:SOT-23-5"))
+    (path "/6c1d4c4b-8f79-5c1b-8dce-aab5d76b14d3/68c2183f-e515-5d51-8676-c213ca6c3ea1"
+      (reference "U102")
+      (unit 1)
+      (value "MT3608")
+      (footprint "Package_TO_SOT_SMD:SOT-23-6"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/be098f43-d440-55d0-8529-d91701cbf185"
+      (reference "U201")
+      (unit 1)
+      (value "MSP430FR5994IPN")
+      (footprint "Package_QFP:LQFP-80_12x12mm_P0.5mm"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/29f2cd25-1803-56db-ac75-8227bb04f4f9"
+      (reference "U202")
+      (unit 1)
+      (value "W25Q64JVSSIQ")
+      (footprint "Package_SO:SOIC-8_5.23x5.23mm_P1.27mm"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/93a7fbf5-507e-522d-870f-960cd58de59c"
+      (reference "U301")
+      (unit 1)
+      (value "ADF7021-NBCPZ")
+      (footprint "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm_ThermalVias"))
+    (path "/43064c80-2379-5211-a1c3-e98ed408a6fa/c4522079-29c0-5b26-bb04-35b7d1c70018"
+      (reference "U401")
+      (unit 1)
+      (value "PHA-1+")
+      (footprint "Package_TO_SOT_SMD:SOT-89-3"))
+    (path "/f6175560-da66-5019-89e7-c85af58b16c8/af548dc6-84b1-5f7c-a934-ee9c1bc9278e"
+      (reference "U601")
+      (unit 1)
+      (value "PE4259")
+      (footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"))
+    (path "/c1fc0a2e-ef9d-5017-bc28-f368fa19850b/22dce84e-7316-55b0-a5a1-11bae1f1edc0"
+      (reference "Y201")
+      (unit 1)
+      (value "32.768kHz")
+      (footprint "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"))
+    (path "/8ba2f4a3-c111-5036-9f70-ed0fc0538836/6387a8ca-79e4-5bde-902a-289b67e10d81"
+      (reference "Y301")
+      (unit 1)
+      (value "19.2MHz TCXO 2.5ppm clipped-sine")
+      (footprint "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"))))
